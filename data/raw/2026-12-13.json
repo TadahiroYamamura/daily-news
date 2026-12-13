@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
- "fetched_at": "2026-12-13T04:00:44.802647+00:00",
- "security_since": "2026-12-11T04:00:44.802647+00:00",
+ "fetched_at": "2026-12-13T04:03:10.970684+00:00",
+ "security_since": "2026-12-11T04:03:10.970684+00:00",
  "sources": {
   "hatena": {
    "ok": true,
@@ -47,7 +47,7 @@
    "source": "hatena",
    "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
    "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-   "score": 67,
+   "score": 70,
    "description": "前半と後半で対象を分けた 30分を前半と後半に分けました。 前半：技術によらないAIのニュース 後半：技術寄りの話。最初はVS CodeとGitHub Copilotの更新、5月からはGitHubのブログやchangelogも見るようになり、6月からはClaude Codeが中心 事業側の人には、毎回「前半で抜けてもらって大丈夫」と声をかけていました。...",
    "hatena_categories": [
     "IT総合",
@@ -59,7 +59,7 @@
    "source": "hatena",
    "title": "電気工事士に逃げたエンジニアの末路",
    "url": "https://anond.hatelabo.jp/20261212230235",
-   "score": 151,
+   "score": 152,
    "description": "Web系エンジニアを9年やってた。35歳。 去年、チームが8人から3人になった時点で「次は自分だな」と思って、AIに取られない仕事を探した。行き着いたのが電気工事士。現場仕事は当分ロボットには無理だろうと。 第二種は独学で取った。筆記は過去問を回せば受かる。技能は工具と練習用の電線セットを買って、候補問題13...",
    "hatena_categories": [
     "IT総合",
@@ -71,7 +71,7 @@
    "source": "hatena",
    "title": "全員がプロダクトエンジニア。でも割合は人それぞれかなぁ - Mitsuyuki.Shiiba",
    "url": "https://bufferings.hatenablog.com/entry/2026/12/12/120534",
-   "score": 41,
+   "score": 42,
    "description": "ⓘ この記事は ChatGPT と Claude といっしょに書きました。 「生成AIだ！プロダクトエンジニアだ！エンジニアが顧客の声を直接聞きに行くぞ！」ってのを最近ちょくちょく見かける。それはそうだなーと思う。ただ、みんなが同じくらい横にがーっと広がるのかというと、それもちょっと違うかも？という気持ちもあるので、...",
    "hatena_categories": [
     "IT総合",
@@ -125,7 +125,7 @@
    "source": "hatena",
    "title": "新しい gTLD の .web ドメインについて | blog.jxck.io",
    "url": "https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html",
-   "score": 30,
+   "score": 31,
    "description": "Intro 最初の提案から 25 年以上経ち、ついに .web ドメインが gTLD に追加された。 このドメインの意味と、取得するかどうかについて解説する。 新 gTLD の .web .web は新しい汎用的な Top Level Domain (gTLD) だ。 .web Top-Level Domain https://www.iana.org/domains/root/db/web 実は、構想自体は 2000 年の時点...",
    "hatena_categories": [
     "IT総合",
@@ -137,7 +137,7 @@
    "source": "hatena",
    "title": "PQC 移行の難しさと自前で持たない暗号化 | blog.jxck.io",
    "url": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
-   "score": 14,
+   "score": 15,
    "description": "Intro 量子コンピュータの実現を待たずに、PQC への移行が前倒しされる時代に突入した。 では、具体的に何をどう対応すれば良いのだろうか? 対応するうえでの懸念点などについて解説する。 この記事は、サイバーセキュリティアドベントカレンダー 6 日目である。 移行先 移行先はシンプルだ。ゴールは明確に以下となる。...",
    "hatena_categories": [
     "IT総合",
@@ -174,7 +174,7 @@
    "source": "hatena",
    "title": "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い｜セコムトラストシステムズ",
    "url": "https://www.secomtrust.net/topics/2026/901277bb7b46884c55d60beaa938d94934c55b5a/",
-   "score": 7,
+   "score": 8,
    "description": "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い セコムトラストシステムズ株式会社が発行する「セコムパスポート for Web」の一部のSSL/TLSサーバー証明書について、証明書のシリアル番号を生成する処理に不備があることが判明しました。 このため、該当する証明書を2026年12月19...",
    "hatena_categories": [
     "IT総合"
@@ -193,6 +193,18 @@
    ]
   },
   {
+   "id": "hatena-45d7d78619",
+   "source": "hatena",
+   "title": "LINE BOIL STUDIO｜AI不使用・手描き線揺れジェネレーター",
+   "url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
+   "score": 27,
+   "description": "DROP ON LIGHT TABLE ここに画像をドロップして作画デスクに載せる PNG（透過対応）・JPG・WebP・SVG ／ 外部サーバーへの送信は一切ありません",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習"
+   ]
+  },
+  {
    "id": "hatena-29bff00192",
    "source": "hatena",
    "title": "ダムフォン「INFOBAR ZERO」の予約が好調 誰が何を目的に買うのか？",
@@ -201,18 +213,6 @@
    "description": "アクセス数の1位は、KDDIが12月25日に発売する「INFOBAR ZERO」の予約が好調であることを伝えた記事です。 INFOBAR ZEROはインターネット接続機能をあえて搭載していない、欧米では「Dumb phone（ダムフォン）」と呼ばれる端末です。2週間前のアクセスランキングでも関連する1位となりましたが、私が思っている以上にニ...",
    "hatena_categories": [
     "IT総合"
-   ]
-  },
-  {
-   "id": "hatena-45d7d78619",
-   "source": "hatena",
-   "title": "LINE BOIL STUDIO｜AI不使用・手描き線揺れジェネレーター",
-   "url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
-   "score": 26,
-   "description": "DROP ON LIGHT TABLE ここに画像をドロップして作画デスクに載せる PNG（透過対応）・JPG・WebP・SVG ／ 外部サーバーへの送信は一切ありません",
-   "hatena_categories": [
-    "IT総合",
-    "AI・機械学習"
    ]
   },
   {
@@ -245,7 +245,7 @@
    "source": "hatena",
    "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-   "score": 4,
+   "score": 6,
    "description": "もう1つは、AIが自らの後継となるAIを開発する「再帰的自己改善」（RSI）によって、能力向上がどこまで加速しうるかを経済モデルで分析した研究で、こちらはAnthropicの研究者らの個人の見解という位置付けになっている。 公式発表では、AIがAIの研究開発を自動化することによるリスクの評価を「低」から「不確実」に引...",
    "hatena_categories": [
     "IT総合",
@@ -1800,7 +1800,7 @@
    "source": "hn",
    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
    "url": "https://news.ycombinator.com/item?id=50870672",
-   "score": 228,
+   "score": 232,
    "description": "",
    "article_url": "https://math.mit.edu/~drew/erh/",
    "comments": 133
@@ -1810,10 +1810,10 @@
    "source": "hn",
    "title": "The abc conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50867875",
-   "score": 507,
+   "score": 508,
    "description": "",
    "article_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "comments": 483
+   "comments": 484
   },
   {
    "id": "hn-6d3fda62f9",
@@ -1850,10 +1850,10 @@
    "source": "hn",
    "title": "Cat Petting Simulator",
    "url": "https://news.ycombinator.com/item?id=50869171",
-   "score": 167,
+   "score": 168,
    "description": "",
    "article_url": "https://pet-the-cat.pages.dev/",
-   "comments": 62
+   "comments": 63
   },
   {
    "id": "hn-302e2af624",
@@ -1870,7 +1870,7 @@
    "source": "hn",
    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
    "url": "https://news.ycombinator.com/item?id=50867581",
-   "score": 292,
+   "score": 293,
    "description": "",
    "article_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
    "comments": 89
@@ -1930,10 +1930,10 @@
    "source": "hn",
    "title": "Ask HN: What are your favorite niche books?",
    "url": "https://news.ycombinator.com/item?id=50865757",
-   "score": 281,
+   "score": 282,
    "description": "",
    "article_url": "",
-   "comments": 357
+   "comments": 358
   },
   {
    "id": "hn-2bc4c807c9",
@@ -1963,7 +1963,7 @@
    "score": 83,
    "description": "",
    "article_url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-   "comments": 50
+   "comments": 51
   },
   {
    "id": "hn-47fc7e34c8",
@@ -1993,7 +1993,7 @@
    "score": 57,
    "description": "",
    "article_url": "https://github.com/Pauli1Go/a12z-linux",
-   "comments": 7
+   "comments": 8
   },
   {
    "id": "hn-12d2159edb",
@@ -2040,7 +2040,7 @@
    "source": "hn",
    "title": "Show HN: No Slop UI",
    "url": "https://news.ycombinator.com/item?id=50865101",
-   "score": 128,
+   "score": 131,
    "description": "",
    "article_url": "https://no-slop-ui.dev/",
    "comments": 100
@@ -2080,7 +2080,7 @@
    "source": "hn",
    "title": "Where we live, and where we don't",
    "url": "https://news.ycombinator.com/item?id=50866224",
-   "score": 167,
+   "score": 168,
    "description": "",
    "article_url": "https://wherewelive.bogachev.fr/",
    "comments": 66
@@ -2113,7 +2113,7 @@
    "score": 927,
    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
    "language": "Python",
-   "stars_total": 24010
+   "stars_total": 24011
   },
   {
    "id": "github-c3ab68c466",
@@ -2123,7 +2123,7 @@
    "score": 1090,
    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
    "language": "Go",
-   "stars_total": 39387
+   "stars_total": 39389
   },
   {
    "id": "github-48d4d83b7b",
@@ -2153,7 +2153,7 @@
    "score": 607,
    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
    "language": "TypeScript",
-   "stars_total": 93614
+   "stars_total": 93616
   },
   {
    "id": "github-2693809b1e",
@@ -2183,7 +2183,7 @@
    "score": 1109,
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "language": "JavaScript",
-   "stars_total": 210756
+   "stars_total": 210761
   },
   {
    "id": "github-78217d16ae",
@@ -2193,7 +2193,7 @@
    "score": 293,
    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
    "language": "Go",
-   "stars_total": 6339
+   "stars_total": 6340
   },
   {
    "id": "github-e76ca066ff",
@@ -2203,7 +2203,7 @@
    "score": 1618,
    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
    "language": "TypeScript",
-   "stars_total": 10025
+   "stars_total": 10030
   },
   {
    "id": "security_aikido-7363b6b6ba",
