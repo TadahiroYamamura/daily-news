@@ -15,6 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 CATEGORIES = ["AI", "セキュリティ", "OSS", "個人開発・SaaS", "キャリア", "JS/TS", "技術一般", "その他"]
+SUMMARY_LEN = 80  # 全エントリーの概要は一目で読める長さに切る
 STARS = {3: "★★★", 2: "★★", 1: "★"}
 TRANSLATE_TITLE = {"hn", "security"}  # GitHubはリポジトリ名なので訳さない
 SECTION_SOURCES = ["hatena", "zenn", "hn", "github", "security"]
@@ -124,9 +125,9 @@ def render(raw, scores, prev):
         return (" " + " ".join(t)) if t else ""
 
     def summary(it):
-        if it["source"] == "github":
-            return scores[it["id"]].get("desc_ja") or ""
-        return it.get("description") or ""
+        text = scores[it["id"]].get("desc_ja") if it["source"] == "github" else it.get("description")
+        text = " ".join((text or "").split())
+        return text if len(text) <= SUMMARY_LEN else text[:SUMMARY_LEN] + "…"
 
     out = [
         "---",
