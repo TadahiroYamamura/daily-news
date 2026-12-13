@@ -1,0 +1,240 @@
+#!/usr/bin/env python3
+"""取得結果JSON + AIの採点JSON から、トレンドレポートのMarkdownを組み立てる。
+
+AIが判断するのは採点JSONの中身(興味度・カテゴリ・メモ・翻訳)だけで、
+並び順・重複判定・前日との継続判定・書式はすべてこのスクリプトが決める。
+
+  python3 trend/report.py todo   RAW.json [--prev PREV.json]           > todo.json
+  python3 trend/report.py render RAW.json SCORES.json [--prev PREV.json] > report.md
+"""
+
+import argparse
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+CATEGORIES = ["AI", "セキュリティ", "OSS", "個人開発・SaaS", "キャリア", "JS/TS", "技術一般", "その他"]
+STARS = {3: "★★★", 2: "★★", 1: "★"}
+ENGLISH_SOURCES = {"hn", "github", "security"}
+SECTION_SOURCES = ["hatena", "zenn", "hn", "github", "security"]
+SOURCE_NAMES = {
+    "hatena": "はてブIT",
+    "zenn": "Zenn",
+    "hn": "Hacker News",
+    "github": "GitHub Trending",
+    "security": "セキュリティブログ",
+}
+
+
+def load(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def prev_urls(prev):
+    return {it["url"] for it in prev.get("items", [])} if prev else set()
+
+
+def visible_items(raw):
+    """レポートに載せる項目。はてブと同じURLのZenn記事はZenn側から外す。"""
+    items = raw["items"]
+    hatena_urls = {it["url"] for it in items if it["source"] == "hatena"}
+    out = []
+    for it in items:
+        if it["source"] == "zenn" and it["url"] in hatena_urls:
+            continue
+        out.append(it)
+    return out, hatena_urls
+
+
+def cmd_todo(args):
+    raw = load(args.raw)
+    items, _ = visible_items(raw)
+    todo = []
+    for it in items:
+        entry = {"id": it["id"], "source": it["source"], "title": it["title"]}
+        if it.get("description"):
+            entry["description"] = it["description"]
+        if it["source"] in ENGLISH_SOURCES:
+            entry["needs"] = ["title_ja"] + (["desc_ja"] if it["source"] == "github" and it.get("description") else [])
+        todo.append(entry)
+    json.dump({"categories": CATEGORIES, "items": todo}, sys.stdout, ensure_ascii=False, indent=1)
+    print()
+
+
+def validate(items, scores):
+    errors = []
+    ids = {it["id"] for it in items}
+    for it in items:
+        s = scores.get(it["id"])
+        if s is None:
+            errors.append(f"{it['id']}: 採点がない")
+            continue
+        if s.get("interest") not in (1, 2, 3):
+            errors.append(f"{it['id']}: interest は 1〜3 の整数")
+        if s.get("category") not in CATEGORIES:
+            errors.append(f"{it['id']}: category は {CATEGORIES} のどれか")
+        if s.get("interest") in (2, 3) and not (s.get("memo") or "").strip():
+            errors.append(f"{it['id']}: ★★以上は memo が必須")
+        if it["source"] in ENGLISH_SOURCES and not (s.get("title_ja") or "").strip():
+            errors.append(f"{it['id']}: title_ja が必須")
+        if it["source"] == "github" and it.get("description") and not (s.get("desc_ja") or "").strip():
+            errors.append(f"{it['id']}: desc_ja が必須")
+    for extra in sorted(set(scores) - ids):
+        errors.append(f"{extra}: 取得結果にないid")
+    return errors
+
+
+def cell(text):
+    return (text or "").replace("|", "\\|").replace("\n", " ").strip()
+
+
+def link_text(text):
+    return (text or "").replace("[", "［").replace("]", "］").replace("\n", " ").strip()
+
+
+def score_label(it):
+    v = it.get("score")
+    if v is None:
+        return ""
+    return {"hatena": f"{v} users", "zenn": f"{v} likes", "hn": f"{v}pt", "github": f"+{v} stars"}.get(it["source"], str(v))
+
+
+def sort_key(it):
+    return -(it.get("score") or 0)
+
+
+def render(raw, scores, prev):
+    items, hatena_urls = visible_items(raw)
+    zenn_urls = {it["url"] for it in raw["items"] if it["source"] == "zenn"}
+    seen_before = prev_urls(prev)
+
+    def title(it):
+        return scores[it["id"]].get("title_ja") or it["title"]
+
+    def tags(it):
+        t = []
+        if it["url"] in seen_before:
+            t.append("(継続)")
+        if it["source"] == "hatena" and it["url"] in zenn_urls:
+            t.append("(Zennでも人気)")
+        return (" " + " ".join(t)) if t else ""
+
+    def summary(it):
+        if it["source"] == "github":
+            return scores[it["id"]].get("desc_ja") or ""
+        return it.get("description") or ""
+
+    out = [
+        "---",
+        f"date: {raw['date']}",
+        f"fetched_at: {raw['fetched_at']}",
+        f"generated_at: {datetime.now(timezone.utc).isoformat(timespec='seconds')}",
+        "---",
+        "",
+        f"# トレンドネタ: {raw['date']}",
+        "",
+    ]
+    by_source = {s: sorted([i for i in items if i["source"] == s], key=sort_key) for s in SECTION_SOURCES}
+
+    for src in ["hatena", "zenn", "hn", "github"]:
+        group = by_source[src]
+        out.append(f"## {SOURCE_NAMES[src]}")
+        out.append("")
+        if not raw["sources"].get(src, {}).get("ok"):
+            out += ["取得できませんでした。", ""]
+            continue
+        picks = sorted(
+            [i for i in group if scores[i["id"]]["interest"] >= 2],
+            key=lambda i: (-scores[i["id"]]["interest"], sort_key(i)),
+        )
+        out.append("### 注目リポジトリ" if src == "github" else "### 注目トピック")
+        out.append("")
+        if picks:
+            if src == "github":
+                out += ["| リポジトリ | 今日のスター | 言語 | 興味度 | メモ |", "|---|---|---|---|---|"]
+            else:
+                head = {"hatena": "ブクマ数", "zenn": "いいね", "hn": "ポイント"}[src]
+                out += [f"| タイトル | {head} | 興味度 | カテゴリ | メモ |", "|---|---|---|---|---|"]
+            for i in picks:
+                s = scores[i["id"]]
+                name = f"[{cell(link_text(i['title'] if src == 'github' else title(i)))}]({i['url']})"
+                if src == "github":
+                    row = [name, score_label(i), cell(i.get("language")), STARS[s["interest"]], cell(s.get("memo"))]
+                else:
+                    row = [name, score_label(i), STARS[s["interest"]], s["category"], cell(s.get("memo"))]
+                out.append("| " + " | ".join(row) + " |")
+        else:
+            out.append("該当なし")
+        out.append("")
+        out.append("### 全リポジトリ" if src == "github" else "### 全エントリー")
+        out.append("")
+        for n, i in enumerate(group, 1):
+            if src == "github":
+                meta = ", ".join(x for x in [score_label(i), i.get("language")] if x)
+                line = f"{n}. [{i['title']}]({i['url']}) ({meta}){tags(i)}"
+            else:
+                meta = f" ({score_label(i)})" if score_label(i) else ""
+                line = f"{n}. [{link_text(title(i))}]({i['url']}){meta}{tags(i)}"
+            if summary(i):
+                line += f" - {summary(i)}"
+            out.append(line)
+        out.append("")
+
+    out.append("## セキュリティブログ")
+    out.append("")
+    sec_ok = raw["sources"].get("security", {}).get("ok")
+    sec = [i for i in by_source["security"] if scores[i["id"]]["interest"] == 3]
+    sec.sort(key=lambda i: i.get("published_at") or "", reverse=True)
+    if not sec_ok:
+        out.append("取得できませんでした。")
+    elif sec:
+        for i in sec:
+            day = (i.get("published_at") or "")[:10]
+            out.append(f"- [{link_text(title(i))}]({i['url']}) ({i['blog']}, {day}) - {cell(scores[i['id']].get('memo'))}")
+    else:
+        out.append("前回以降の新着で★★★の記事はありません。")
+    out.append("")
+
+    failed = []
+    for src, st in raw["sources"].items():
+        if not st.get("ok"):
+            failed.append(f"- {SOURCE_NAMES.get(src, src)}: {st.get('error', '')}")
+        for w in st.get("warnings") or []:
+            failed.append(f"- {SOURCE_NAMES.get(src, src)}（一部）: {w}")
+    if failed:
+        out += ["## 取得できなかったソース", ""] + failed + [""]
+    return "\n".join(out).rstrip() + "\n"
+
+
+def cmd_render(args):
+    raw = load(args.raw)
+    scores = load(args.scores).get("scores", {})
+    prev = load(args.prev) if args.prev and Path(args.prev).exists() else None
+    items, _ = visible_items(raw)
+    errors = validate(items, scores)
+    if errors:
+        print("採点JSONに問題があります:", file=sys.stderr)
+        for e in errors:
+            print("  " + e, file=sys.stderr)
+        sys.exit(2)
+    sys.stdout.write(render(raw, scores, prev))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    t = sub.add_parser("todo")
+    t.add_argument("raw")
+    t.set_defaults(fn=cmd_todo)
+    r = sub.add_parser("render")
+    r.add_argument("raw")
+    r.add_argument("scores")
+    r.add_argument("--prev")
+    r.set_defaults(fn=cmd_render)
+    args = ap.parse_args()
+    args.fn(args)
+
+
+if __name__ == "__main__":
+    main()
