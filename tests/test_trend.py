@@ -127,11 +127,10 @@ def scores_fixture():
 
 class ReportTest(unittest.TestCase):
     def test_render(self):
-        prev = {"items": [{"url": "https://example.com/a"}]}
-        files = report.render(raw_fixture(), scores_fixture()["scores"], prev)
+        files = report.render(raw_fixture(), scores_fixture()["scores"])
         self.assertEqual(set(files), {"trend.md", "hatena.md", "zenn.md", "hn.md", "github.md", "security.md"})
         summary, hatena = files["trend.md"], files["hatena.md"]
-        self.assertIn("1. [記事A](https://example.com/a) (400 users) (継続) ★★★ - 説明A", hatena)
+        self.assertIn("1. [記事A](https://example.com/a) (400 users) ★★★ - 説明A", hatena)
         self.assertIn("(Zennでも人気)", hatena)
         self.assertNotIn("zenn.dev/u/articles/x", files["zenn.md"])
         self.assertIn("| [HNで紹介: x\\|y](https://news.ycombinator.com/item?id=1) | 300pt | ★★ | OSS | メモ\\|HN |", summary)

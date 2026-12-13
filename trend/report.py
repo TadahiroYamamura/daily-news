@@ -2,10 +2,10 @@
 """取得結果JSON + AIの採点JSON から、トレンドレポートのMarkdownを組み立てる。
 
 AIが判断するのは採点JSONの中身(興味度・カテゴリ・メモ・翻訳)だけで、
-並び順・重複判定・前日との継続判定・書式はすべてこのスクリプトが決める。
+並び順・重複判定・書式はすべてこのスクリプトが決める。
 
-  python3 trend/report.py todo   RAW.json [--prev PREV.json]           > todo.json
-  python3 trend/report.py render RAW.json SCORES.json [--prev PREV.json] --out-dir DIR
+  python3 trend/report.py todo   RAW.json                   > todo.json
+  python3 trend/report.py render RAW.json SCORES.json --out-dir DIR
       → DIR/trend.md(全情報源の注目トピック) と DIR/{hatena,zenn,hn,github,security}.md(全エントリー)
 """
 
@@ -31,10 +31,6 @@ SOURCE_NAMES = {
 
 def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
-
-
-def prev_urls(prev):
-    return {it["url"] for it in prev.get("items", [])} if prev else set()
 
 
 def visible_items(raw):
@@ -119,7 +115,7 @@ FILE_NAMES = {
 }
 
 
-def render(raw, scores, prev):
+def render(raw, scores):
     """ファイル名 → Markdown の辞書を返す。
 
     trend.md は全情報源の注目トピック(★★以上)をまとめた概要、
@@ -127,7 +123,6 @@ def render(raw, scores, prev):
     """
     items, _ = visible_items(raw)
     zenn_urls = {it["url"] for it in raw["items"] if it["source"] == "zenn"}
-    seen_before = prev_urls(prev)
     generated_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     by_source = {s: sorted([i for i in items if i["source"] == s], key=sort_key) for s in SECTION_SOURCES}
     by_source["security"].sort(key=lambda i: i.get("published_at") or "", reverse=True)
@@ -142,8 +137,6 @@ def render(raw, scores, prev):
 
     def tags(it):
         t = []
-        if it["url"] in seen_before:
-            t.append("(継続)")
         if it["source"] == "hatena" and it["url"] in zenn_urls:
             t.append("(Zennでも人気)")
         return (" " + " ".join(t)) if t else ""
@@ -244,7 +237,6 @@ def render(raw, scores, prev):
 def cmd_render(args):
     raw = load(args.raw)
     scores = load(args.scores).get("scores", {})
-    prev = load(args.prev) if args.prev and Path(args.prev).exists() else None
     items, _ = visible_items(raw)
     errors = validate(items, scores)
     if errors:
@@ -254,7 +246,7 @@ def cmd_render(args):
         sys.exit(2)
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    for name, text in render(raw, scores, prev).items():
+    for name, text in render(raw, scores).items():
         (out_dir / name).write_text(text, encoding="utf-8")
         print(f"{name}\t{len(text.encode('utf-8'))} bytes", file=sys.stderr)
 
@@ -268,7 +260,6 @@ def main():
     r = sub.add_parser("render")
     r.add_argument("raw")
     r.add_argument("scores")
-    r.add_argument("--prev")
     r.add_argument("--out-dir", required=True, help="trend.md と情報源ごとの全エントリーを書き出す先")
     r.set_defaults(fn=cmd_render)
     args = ap.parse_args()

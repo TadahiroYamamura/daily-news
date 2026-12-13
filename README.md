@@ -25,7 +25,7 @@ Claudeのクラウド実行環境からは各サイトに直接接続できな�
 {"scores": {"<id>": {"interest": 3, "category": "AI", "memo": "発信に使えるポイント", "title_ja": "英語ソースのみ", "desc_ja": "GitHubの説明文のみ"}}}
 ```
 
-`report.py render --out-dir DIR` は概要 `trend.md` と情報源ごとの全エントリー `hatena.md` `zenn.md` `hn.md` `github.md` `security.md` を書き出す。欠け・範囲外・未知のidを検出したら終了コード2で止まる。並び順・重複(はてブと同じURLのZenn記事はZenn側から外す)・前日との(継続)判定・書式はスクリプト側で決める。
+`report.py render --out-dir DIR` は概要 `trend.md` と情報源ごとの全エントリー `hatena.md` `zenn.md` `hn.md` `github.md` `security.md` を書き出す。欠け・範囲外・未知のidを検出したら終了コード2で止まる。並び順・重複(はてブと同じURLのZenn記事はZenn側から外す)・書式はスクリプト側で決める。
 
 ## テスト
 

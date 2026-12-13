@@ -3,7 +3,6 @@
 ## 1. 取得結果を用意する
 1. `git clone --depth 1 https://github.com/TadahiroYamamura/daily-news` で作業用に取得する。
 2. 今日の日付 D（Asia/Tokyo、YYYY-MM-DD）について `data/raw/D.json` があるか確かめる。なければ5分おきに `git pull` して最大30分待つ。それでもなければ手順5へ進み、「今日の取得結果がまだありません」と報告して終える。
-3. `data/raw/` のうち D より前で最新のファイルを前回分 P とする（なければ前回分なし）。
 
 ## 2. 採点する
 1. `python3 trend/report.py todo data/raw/D.json > /tmp/todo.json` を実行し、出力を読む。
@@ -21,10 +20,10 @@
 - 採点はタイトルと説明文だけから行い、記事本文を取りに行かない
 
 ## 3. レポートを組み立てる
-1. `python3 trend/report.py render data/raw/D.json /tmp/scores.json --prev data/raw/P.json --out-dir /tmp/out` を実行する（前回分がなければ `--prev` を付けない）。`/tmp/out` に次の6ファイルができる。
+1. `python3 trend/report.py render data/raw/D.json /tmp/scores.json --out-dir /tmp/out` を実行する。`/tmp/out` に次の6ファイルができる。
    - `trend.md`: 全情報源の概要（★★以上の一覧とセキュリティの★★★）
    - `hatena.md` `zenn.md` `hn.md` `github.md` `security.md`: 情報源ごとの全エントリー
-2. 終了コード2のときは、標準エラーに出た項目を直して scores.json を書き直し、もう一度実行する。並び順・重複・継続表示・書式はスクリプトが決めるので、出力ファイルを手で書き換えない。
+2. 終了コード2のときは、標準エラーに出た項目を直して scores.json を書き直し、もう一度実行する。並び順・重複・書式はスクリプトが決めるので、出力ファイルを手で書き換えない。
 
 ## 4. 保存する
 `/tmp/out` の6ファイルを、Dropboxの `/daily-news/YYYYMMDD/` に同じファイル名で保存する（YYYYMMDD は D からハイフンを除いたもの）。
