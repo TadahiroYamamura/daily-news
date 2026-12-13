@@ -1,11 +1,11 @@
 {
  "date": "2026-12-13",
- "fetched_at": "2026-12-13T04:17:07.995403+00:00",
- "security_since": "2026-12-11T04:17:07.995403+00:00",
+ "fetched_at": "2026-12-13T04:31:00.253333+00:00",
+ "security_since": "2026-12-11T04:31:00.253333+00:00",
  "sources": {
   "hatena": {
    "ok": true,
-   "count": 137,
+   "count": 136,
    "warnings": []
   },
   "zenn": {
@@ -35,7 +35,7 @@
    "source": "hatena",
    "title": "Claudeの本当の使い方、24,000字で全部書いてみた｜リノビアパートナーズ｜建設業特化型ファンド",
    "url": "https://note.com/renovia/n/nee1cfee53f07",
-   "score": 99,
+   "score": 106,
    "description": "リノビアパートナーズは、建設業に特化した投資会社です。社内でも、AIアシスタントの「Claude（クロード）」を日々の業務で活用しています。 この記事は、「AIは聞いたことがあるけれど、まだ使ったことがない」という方から、「Claudeをもっと使いこなして業務改善や生産性向上につなげたい」という方までを対象とした...",
    "hatena_categories": [
     "IT総合",
@@ -47,7 +47,7 @@
    "source": "hatena",
    "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
    "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-   "score": 73,
+   "score": 77,
    "description": "前半と後半で対象を分けた 30分を前半と後半に分けました。 前半：技術によらないAIのニュース 後半：技術寄りの話。最初はVS CodeとGitHub Copilotの更新、5月からはGitHubのブログやchangelogも見るようになり、6月からはClaude Codeが中心 事業側の人には、毎回「前半で抜けてもらって大丈夫」と声をかけていました。...",
    "hatena_categories": [
     "IT総合",
@@ -55,23 +55,11 @@
    ]
   },
   {
-   "id": "hatena-00dd315599",
-   "source": "hatena",
-   "title": "電気工事士に逃げたエンジニアの末路",
-   "url": "https://anond.hatelabo.jp/20261212230235",
-   "score": 157,
-   "description": "Web系エンジニアを9年やってた。35歳。 去年、チームが8人から3人になった時点で「次は自分だな」と思って、AIに取られない仕事を探した。行き着いたのが電気工事士。現場仕事は当分ロボットには無理だろうと。 第二種は独学で取った。筆記は過去問を回せば受かる。技能は工具と練習用の電線セットを買って、候補問題13...",
-   "hatena_categories": [
-    "IT総合",
-    "エンジニア"
-   ]
-  },
-  {
    "id": "hatena-2ec053a460",
    "source": "hatena",
    "title": "生成AI学習に本使うなら「定価の30倍」 韓国出版界が権利保護へ：朝日新聞",
    "url": "https://www.asahi.com/articles/ASVDD0DJ1VDDUHBI02RM.html",
-   "score": 53,
+   "score": 55,
    "description": "生成AI（人工知能）の学習向けに本を利用する企業に対し、著者や出版社が正当な対価を受け取れるようにするため、韓国の出版業界団体が専用の仲介サイトを開設する。AIによる著作物の利用をめぐって世界的に議…",
    "hatena_categories": [
     "IT総合",
@@ -79,11 +67,22 @@
    ]
   },
   {
+   "id": "hatena-946087843e",
+   "source": "hatena",
+   "title": "ObsidianのMarkdown書式をルール通りに自動整形するプラグイン「Linter」",
+   "url": "https://goryugo.com/20261211/obsidian-linter/",
+   "score": 44,
+   "description": "「Linter」は決めておいたルール通りにMarkdownノートの書式を自動整形するObsidianのコミュニティプラグインです。 もともとプログラミングの世界では、コードの書き方のクセや細かなミスを見つけて整える道具を「リンター（Linter）」と呼びます。その仕組みをObsidianのノートに持ち込んだのがこのプラグイン。見出し...",
+   "hatena_categories": [
+    "IT総合"
+   ]
+  },
+  {
    "id": "hatena-d5d5f4bbf1",
    "source": "hatena",
    "title": "全員がプロダクトエンジニア。でも割合は人それぞれかなぁ - Mitsuyuki.Shiiba",
    "url": "https://bufferings.hatenablog.com/entry/2026/12/12/120534",
-   "score": 43,
+   "score": 45,
    "description": "ⓘ この記事は ChatGPT と Claude といっしょに書きました。 「生成AIだ！プロダクトエンジニアだ！エンジニアが顧客の声を直接聞きに行くぞ！」ってのを最近ちょくちょく見かける。それはそうだなーと思う。ただ、みんなが同じくらい横にがーっと広がるのかというと、それもちょっと違うかも？という気持ちもあるので、...",
    "hatena_categories": [
     "IT総合",
@@ -98,14 +97,28 @@
    ]
   },
   {
-   "id": "hatena-946087843e",
+   "id": "hatena-00dd315599",
    "source": "hatena",
-   "title": "ObsidianのMarkdown書式をルール通りに自動整形するプラグイン「Linter」",
-   "url": "https://goryugo.com/20261211/obsidian-linter/",
-   "score": 40,
-   "description": "「Linter」は決めておいたルール通りにMarkdownノートの書式を自動整形するObsidianのコミュニティプラグインです。 もともとプログラミングの世界では、コードの書き方のクセや細かなミスを見つけて整える道具を「リンター（Linter）」と呼びます。その仕組みをObsidianのノートに持ち込んだのがこのプラグイン。見出し...",
+   "title": "電気工事士に逃げたエンジニアの末路",
+   "url": "https://anond.hatelabo.jp/20261212230235",
+   "score": 164,
+   "description": "Web系エンジニアを9年やってた。35歳。 去年、チームが8人から3人になった時点で「次は自分だな」と思って、AIに取られない仕事を探した。行き着いたのが電気工事士。現場仕事は当分ロボットには無理だろうと。 第二種は独学で取った。筆記は過去問を回せば受かる。技能は工具と練習用の電線セットを買って、候補問題13...",
    "hatena_categories": [
-    "IT総合"
+    "IT総合",
+    "AI・機械学習",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-5ef337fbb1",
+   "source": "hatena",
+   "title": "ソースネクスト、パスワードはなぜ平文で流出したのか 会員情報約2252万件の漏えいで最終報告",
+   "url": "https://japan.cnet.com/article/35256269/",
+   "score": 11,
+   "description": "ソースネクストは12月11日、10月に発生した不正アクセスに関する最終報告を公表した。流出した会員情報は2251万9986件（ソースネクストIDの件数）に上り、パスワードも暗号化が解除され、第三者が読み取れる状態で流出していた。同社は、別のサービスで同じパスワードを使っている場合は、そちらでも変更するよう求めて...",
+   "hatena_categories": [
+    "IT総合",
+    "セキュリティ技術"
    ]
   },
   {
@@ -113,7 +126,7 @@
    "source": "hatena",
    "title": "新しい gTLD の .web ドメインについて | blog.jxck.io",
    "url": "https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html",
-   "score": 33,
+   "score": 34,
    "description": "Intro 最初の提案から 25 年以上経ち、ついに .web ドメインが gTLD に追加された。 このドメインの意味と、取得するかどうかについて解説する。 新 gTLD の .web .web は新しい汎用的な Top Level Domain (gTLD) だ。 .web Top-Level Domain https://www.iana.org/domains/root/db/web 実は、構想自体は 2000 年の時点...",
    "hatena_categories": [
     "IT総合",
@@ -146,15 +159,14 @@
    ]
   },
   {
-   "id": "hatena-5ef337fbb1",
+   "id": "hatena-27db2059b5",
    "source": "hatena",
-   "title": "ソースネクスト、パスワードはなぜ平文で流出したのか 会員情報約2252万件の漏えいで最終報告",
-   "url": "https://japan.cnet.com/article/35256269/",
-   "score": 9,
-   "description": "ソースネクストは12月11日、10月に発生した不正アクセスに関する最終報告を公表した。流出した会員情報は2251万9986件（ソースネクストIDの件数）に上り、パスワードも暗号化が解除され、第三者が読み取れる状態で流出していた。同社は、別のサービスで同じパスワードを使っている場合は、そちらでも変更するよう求めて...",
+   "title": "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い｜セコムトラストシステムズ",
+   "url": "https://www.secomtrust.net/topics/2026/901277bb7b46884c55d60beaa938d94934c55b5a/",
+   "score": 11,
+   "description": "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い セコムトラストシステムズ株式会社が発行する「セコムパスポート for Web」の一部のSSL/TLSサーバー証明書について、証明書のシリアル番号を生成する処理に不備があることが判明しました。 このため、該当する証明書を2026年12月19...",
    "hatena_categories": [
-    "IT総合",
-    "セキュリティ技術"
+    "IT総合"
    ]
   },
   {
@@ -170,17 +182,6 @@
    ]
   },
   {
-   "id": "hatena-27db2059b5",
-   "source": "hatena",
-   "title": "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い｜セコムトラストシステムズ",
-   "url": "https://www.secomtrust.net/topics/2026/901277bb7b46884c55d60beaa938d94934c55b5a/",
-   "score": 8,
-   "description": "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い セコムトラストシステムズ株式会社が発行する「セコムパスポート for Web」の一部のSSL/TLSサーバー証明書について、証明書のシリアル番号を生成する処理に不備があることが判明しました。 このため、該当する証明書を2026年12月19...",
-   "hatena_categories": [
-    "IT総合"
-   ]
-  },
-  {
    "id": "hatena-da950b84f5",
    "source": "hatena",
    "title": "Portable Markdown (PMD) – Markdown with a fixed page layout",
@@ -193,24 +194,24 @@
    ]
   },
   {
-   "id": "hatena-45d7d78619",
-   "source": "hatena",
-   "title": "LINE BOIL STUDIO｜AI不使用・手描き線揺れジェネレーター",
-   "url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
-   "score": 27,
-   "description": "DROP ON LIGHT TABLE ここに画像をドロップして作画デスクに載せる PNG（透過対応）・JPG・WebP・SVG ／ 外部サーバーへの送信は一切ありません",
-   "hatena_categories": [
-    "IT総合",
-    "AI・機械学習"
-   ]
-  },
-  {
    "id": "hatena-6e5a71c7a5",
    "source": "hatena",
    "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
    "score": 8,
    "description": "もう1つは、AIが自らの後継となるAIを開発する「再帰的自己改善」（RSI）によって、能力向上がどこまで加速しうるかを経済モデルで分析した研究で、こちらはAnthropicの研究者らの個人の見解という位置付けになっている。 公式発表では、AIがAIの研究開発を自動化することによるリスクの評価を「低」から「不確実」に引...",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-45d7d78619",
+   "source": "hatena",
+   "title": "LINE BOIL STUDIO｜AI不使用・手描き線揺れジェネレーター",
+   "url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
+   "score": 28,
+   "description": "DROP ON LIGHT TABLE ここに画像をドロップして作画デスクに載せる PNG（透過対応）・JPG・WebP・SVG ／ 外部サーバーへの送信は一切ありません",
    "hatena_categories": [
     "IT総合",
     "AI・機械学習"
@@ -292,7 +293,7 @@
    "source": "hatena",
    "title": "Skills over MCP の話をさせてくれ - takanakahiko’s blog",
    "url": "https://takanakahiko.hatenablog.com/entry/2026/12/12/020727",
-   "score": 67,
+   "score": 68,
    "description": "Skills over MCP の話をしたいと思います。 MCP サーバー自体が Skill を配れるようになったというものです。 これまで MCP はコンテキストをたくさん使うのがネックでしたが、ざっくり言うとそれを軽くするものです。 めっちゃ便利なのと、対応する MCP サーバーやエージェントが増えるほど MCP を足したときのコンテキ...",
    "hatena_categories": [
     "IT総合",
@@ -303,19 +304,6 @@
     "はてなブログ（テクノロジー）",
     "セキュリティ技術",
     "エンジニア"
-   ]
-  },
-  {
-   "id": "hatena-59514505df",
-   "source": "hatena",
-   "title": "AI時代の最低限セキュリティ - Qiita",
-   "url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed",
-   "score": 99,
-   "description": "Tailnet Lock も入れておきましょう。これをオンにすると自分が信頼している端末で署名した端末しかネットワークに参加できなくなります。万が一アカウントやTailscale側が乗っ取られても知らない端末を勝手に追加されることはなくなります。 あと地味に大事な点として、Tailscaleはローカルネットワークとして機能する...",
-   "hatena_categories": [
-    "IT総合",
-    "AI・機械学習",
-    "セキュリティ技術"
    ]
   },
   {
@@ -331,11 +319,24 @@
    ]
   },
   {
+   "id": "hatena-59514505df",
+   "source": "hatena",
+   "title": "AI時代の最低限セキュリティ - Qiita",
+   "url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed",
+   "score": 101,
+   "description": "Tailnet Lock も入れておきましょう。これをオンにすると自分が信頼している端末で署名した端末しかネットワークに参加できなくなります。万が一アカウントやTailscale側が乗っ取られても知らない端末を勝手に追加されることはなくなります。 あと地味に大事な点として、Tailscaleはローカルネットワークとして機能する...",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習",
+    "セキュリティ技術"
+   ]
+  },
+  {
    "id": "hatena-c318aba533",
    "source": "hatena",
    "title": "Go 製 Web フレームワーク Laravel Go を試してみた",
    "url": "https://azukiazusa.dev/blog/try-laravel-go",
-   "score": 40,
+   "score": 41,
    "description": "Laravel Go とは Laravel Go は、ルーティングやミドルウェア、ORM、マイグレーション、キュー、永続ワークフロー（Durable Workflows）、Inertia.js、テストヘルパーを標準で備えた Go 製フルスタックフレームワークです。 Go の流儀に従いサードパーティの HTTP フレームワークを使わず、Go 標準の net/http パッケー...",
    "hatena_categories": [
     "IT総合"
@@ -403,7 +404,7 @@
    "source": "hatena",
    "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
    "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
-   "score": 171,
+   "score": 172,
    "description": "2026/12/12 Zennfes Autumn 2026 オフラインで発表した資料です。 https://classmethod.connpass.com/event/411411/ 1. 動画で概要をざっくり理解する（explainer-video） 2. PRを関心ごとに小さく分け…",
    "hatena_categories": [
     "プログラミング"
@@ -471,7 +472,7 @@
    "source": "hatena",
    "title": "LeanでAPIを検証する仕組み - エムスリーテックブログ",
    "url": "https://www.m3tech.blog/entry/lean-api-verification",
-   "score": 122,
+   "score": 123,
    "description": "はじめに こんにちは、AI・機械学習チームの髙橋です。 この記事はエムスリー Advent Calendar 2026 11日目の記事になります。 前日は三浦さんによるWebの設定画面は3-wayマージで保存しようでした。 Leanのテーマカラー（？）青の地球儀と東京都庁 このエムスリーテックブログでも、ここ1か月で林さん・河合さんによるLeanの記事が2本、田尻さんによるOCamlのエントリー、北川さんによるproperty-based testing (PBT)のエントリーが公開されました。 さらに昨日は社内でLean勉強会が開かれて20人近くが参加するなど、AI駆動開発を前提としたプログ",
    "hatena_categories": [
     "プログラミング"
@@ -750,7 +751,7 @@
    "source": "hatena",
    "title": "大阪のマンション地下にデータセンターができ、水道水が40℃に…酒屋では「コルクが勝手に抜けて商売にならない」→なぜそんな場所に？ 写真や資料から事情が見えてきた",
    "url": "https://togetter.com/li/2782226",
-   "score": 164,
+   "score": 165,
    "description": "大阪のマンション地下にデータセンター 水温上昇など影響も | NHKニュース 【NHK】全国で整備が進むデータセンターをめぐり一部の事業者と住民との間で摩擦も起きる中、大阪・東淀川区にあるマンションで、地下のデータセンターが稼働したあと、1階の保育園などで部屋や水道水の温度が… NHKニュース 無断合成反対派 @laz75n ・水温が40度に上昇して手洗いに使えない ・保育園の冷房を19℃設定しても室温は28℃ ・酒屋のコルクが勝手に抜けて商売にならない 全て実際に起きています。 x.com/nhk_bknews/sta… 2026-12-10 22:34:41 ぽめり @_pomeri_ こ",
    "hatena_categories": [
     "AI・機械学習"
@@ -763,17 +764,6 @@
    "url": "https://pc.watch.impress.co.jp/docs/news/2164296.html",
    "score": 12,
    "description": "",
-   "hatena_categories": [
-    "AI・機械学習"
-   ]
-  },
-  {
-   "id": "hatena-ac8708c07b",
-   "source": "hatena",
-   "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
-   "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
-   "score": 11,
-   "description": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。 GPT‑6.3 Astra のご紹介 | OpenAI https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/ GPT-6シリーズはフラッグシップモデルの「Astra」、高性能モデルの「Sol」、価格と性能のバランスをとった「Terra」、低価格な「Luna」の4種類に分かれて提供されています。GPT-6.3 ",
    "hatena_categories": [
     "AI・機械学習"
    ]
@@ -801,6 +791,17 @@
    ]
   },
   {
+   "id": "hatena-ac8708c07b",
+   "source": "hatena",
+   "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+   "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+   "score": 12,
+   "description": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。 GPT‑6.3 Astra のご紹介 | OpenAI https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/ GPT-6シリーズはフラッグシップモデルの「Astra」、高性能モデルの「Sol」、価格と性能のバランスをとった「Terra」、低価格な「Luna」の4種類に分かれて提供されています。GPT-6.3 ",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
    "id": "hatena-ec5873c24b",
    "source": "hatena",
    "title": "2026年に技術横断チームで起きた変化",
@@ -817,7 +818,7 @@
    "source": "hatena",
    "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い　驚きの活用事例が続々",
    "url": "https://ascii.jp/elem/000/004/460/4460024/",
-   "score": 273,
+   "score": 275,
    "description": "Googleが12月8日に公開した画像生成AIモデル「Nano Banana 3」を使った、漫画の仕上げ、1枚のイラストからのアバター作成、動画制作、画像認識など、幅広い活用事例が報告されている。 漫画家のだろめおんさんは、以前のテストと同じページのラフを使い、Nano Banana 3で一度に仕上げた例を投稿した。作画の仕上げや影、網点を加えた作例で、ラフと参照画像を使ったという。 ベンチマークとして前と同じページ。 nanobanana3 一発でこれ出してきた。 — だろめおん🖋 (@daromeon) December 8, 2026 Live2D風のアバター作成では、LivLivが自社",
    "hatena_categories": [
     "AI・機械学習"
@@ -828,7 +829,7 @@
    "source": "hatena",
    "title": "なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？",
    "url": "https://zenn.dev/pdfractal/articles/c996862f085b5b",
-   "score": 148,
+   "score": 149,
    "description": "両書に共通するのは、これまで努力してきたにもかかわらず十分な成果を得られなかった人に対して、努力の方向を変えることで成功に近づけるというイメージを提供していることです。読者にとっては、自分の能力や長年の蓄積が不足していると指摘されるよりも、これまで採用してきた方法論に問題があったと説明される方が、はるかに受け入れやすいでしょう。「正しい方法論を知れば、非効率な努力から脱出して成功できる」という構造は、自己啓発書や自己啓発セミナーに広く見られるものです。 両書の能力形成論も逆算型である 『金持ち父さん 貧乏父さん』を読んで、収入を生み出す資産を取得することが重要だと理解したところで、どのような資",
    "hatena_categories": [
     "AI・機械学習"
@@ -885,17 +886,6 @@
    "url": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62",
    "score": 43,
    "description": "この記事は「botter／AI投資アドベントカレンダー」12日目の記事です。 「botを作ってみたいけど、最初に何を作ればいいか分からない……」 たぶん、これから始めようとする人の99%はここで止まると思います。自分もそうでした。 そこで今回は、いきなり取引botを作り始めるのではなく、**「まずは勝っている人を徹底的に観察して、そこから最初の一歩をどう踏み出すか」**というアプローチについて、実際にやったことをまとめてみました。 Hyperliquidで「本当に稼ぎ続けている」アカウントを探す 最初の戦略を頭の中だけで考えようとすると、たいてい「どこかで聞いたことがある手法」になりがちです。",
-   "hatena_categories": [
-    "AI・機械学習"
-   ]
-  },
-  {
-   "id": "hatena-718fddf16f",
-   "source": "hatena",
-   "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供　日本でも利用可能",
-   "url": "https://www.watch.impress.co.jp/docs/news/2164081.html",
-   "score": 141,
-   "description": "",
    "hatena_categories": [
     "AI・機械学習"
    ]
@@ -1281,7 +1271,7 @@
    "source": "hatena",
    "title": "タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か | 毎日新聞",
    "url": "https://mainichi.jp/articles/20261211/k00/00m/020/360000c",
-   "score": 83,
+   "score": 84,
    "description": "記者会見で謝罪する全国銀行協会の松本康幸専務理事（右から2人目）ら＝東京都千代田区で2026年12月11日午後4時2分、中川祐一撮影 全国銀行協会（全銀協）は11日、不正アクセスで個人情報が流出した恐れがあり、その中に個人情報漏えい対策のためサービスを利用した人が多数含まれている可能性を明らかにした。今回流出の恐れがあるのは約12万人で、その大多数がカーシェアサービス「タイムズカー」の不正アクセスなどの問題発覚後の利用者だった。情報の悪用防止のため協会のシステムを利用したが、再び流出被害に遭った可能性がある。 不正アクセスを受けたのは、全銀協が運営する「全国銀行個人信用情報センター」（KSC）",
    "hatena_categories": [
     "セキュリティ技術"
@@ -1347,7 +1337,7 @@
    "source": "hatena",
    "title": "【完全解説】Cloudflareの教科書 ― ゼロから学ぶWeb開発とインフラ｜増田 大夢｜CRAFTORY",
    "url": "https://note.com/hiromu0228/n/n5a8035a86245",
-   "score": 249,
+   "score": 250,
    "description": "本記事は、継続的にアップデートしていく「Cloudflareの教科書」です。 Cloudflareの新サービスや機能改善に合わせて、随時内容の追記・修正を行っていきます。ぜひ本記事をブックマークして、 Cloudflareを学ぶ際の参考書として長く活用していただければ嬉しいです。 AIの進化によって、個人でも本格的なWebサービスを開発できる時代になりました。そして、そうしたサービスを公開し、運用するためのインフラも大きく進化しています。 独自ドメインの取得、Webサイトの公開、バックエンドの実行、データベース、ファイルストレージ、定期処理、AI、セキュリティ対策。これらの多くをCloudfl",
    "hatena_categories": [
     "セキュリティ技術"
@@ -1800,57 +1790,57 @@
    "source": "hn",
    "title": "I found re-used images in Alzheimer's papers",
    "url": "https://news.ycombinator.com/item?id=50870018",
-   "score": 377,
+   "score": 384,
    "description": "",
    "article_url": "https://science.caseyhandmer.com/alzheimers/",
-   "comments": 170
+   "comments": 176
   },
   {
    "id": "hn-61d706da19",
    "source": "hn",
    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
    "url": "https://news.ycombinator.com/item?id=50870672",
-   "score": 239,
+   "score": 245,
    "description": "",
    "article_url": "https://math.mit.edu/~drew/erh/",
-   "comments": 136
+   "comments": 139
   },
   {
    "id": "hn-0991c990ed",
    "source": "hn",
    "title": "The abc conjecture [pdf]",
    "url": "https://news.ycombinator.com/item?id=50867875",
-   "score": 510,
+   "score": 511,
    "description": "",
    "article_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "comments": 488
-  },
-  {
-   "id": "hn-30db033106",
-   "source": "hn",
-   "title": "Installing PWA just became way easier",
-   "url": "https://news.ycombinator.com/item?id=50871407",
-   "score": 94,
-   "description": "",
-   "article_url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-   "comments": 25
+   "comments": 490
   },
   {
    "id": "hn-6d3fda62f9",
    "source": "hn",
    "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
    "url": "https://news.ycombinator.com/item?id=50871717",
-   "score": 33,
+   "score": 37,
    "description": "",
    "article_url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
    "comments": 6
+  },
+  {
+   "id": "hn-30db033106",
+   "source": "hn",
+   "title": "Installing PWA just became way easier",
+   "url": "https://news.ycombinator.com/item?id=50871407",
+   "score": 103,
+   "description": "",
+   "article_url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+   "comments": 26
   },
   {
    "id": "hn-ca148c4370",
    "source": "hn",
    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
    "url": "https://news.ycombinator.com/item?id=50867196",
-   "score": 300,
+   "score": 305,
    "description": "",
    "article_url": "https://github.com/McFredward/TableTop-Beamer",
    "comments": 59
@@ -1860,47 +1850,47 @@
    "source": "hn",
    "title": "Cat Petting Simulator",
    "url": "https://news.ycombinator.com/item?id=50869171",
-   "score": 171,
+   "score": 174,
    "description": "",
    "article_url": "https://pet-the-cat.pages.dev/",
-   "comments": 63
+   "comments": 67
   },
   {
    "id": "hn-302e2af624",
    "source": "hn",
    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
    "url": "https://news.ycombinator.com/item?id=50869674",
-   "score": 103,
+   "score": 105,
    "description": "",
    "article_url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
    "comments": 5
-  },
-  {
-   "id": "hn-ef7f20b211",
-   "source": "hn",
-   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-   "url": "https://news.ycombinator.com/item?id=50867581",
-   "score": 295,
-   "description": "",
-   "article_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-   "comments": 91
   },
   {
    "id": "hn-bd44df175f",
    "source": "hn",
    "title": "Play accordion on your laptop keyboard",
    "url": "https://news.ycombinator.com/item?id=50827153",
-   "score": 9,
+   "score": 13,
    "description": "",
    "article_url": "https://tylerwhughes.com/accordion/",
-   "comments": 1
+   "comments": 2
+  },
+  {
+   "id": "hn-ef7f20b211",
+   "source": "hn",
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "url": "https://news.ycombinator.com/item?id=50867581",
+   "score": 298,
+   "description": "",
+   "article_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "comments": 91
   },
   {
    "id": "hn-66fb9c660f",
    "source": "hn",
    "title": "Teaching distributed SQLite to agree on what time it is",
    "url": "https://news.ycombinator.com/item?id=50825662",
-   "score": 16,
+   "score": 18,
    "description": "",
    "article_url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
    "comments": 2
@@ -1910,7 +1900,7 @@
    "source": "hn",
    "title": "Acorn Computers co-founder Chris Curry dies aged 80",
    "url": "https://news.ycombinator.com/item?id=50861722",
-   "score": 175,
+   "score": 177,
    "description": "",
    "article_url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
    "comments": 38
@@ -1920,27 +1910,27 @@
    "source": "hn",
    "title": "Critical security update in Home Assistant 2026.12.2",
    "url": "https://news.ycombinator.com/item?id=50867211",
-   "score": 191,
+   "score": 195,
    "description": "",
    "article_url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-   "comments": 141
+   "comments": 142
   },
   {
    "id": "hn-302e6d368a",
    "source": "hn",
    "title": "Ask HN: What are your favorite niche books?",
    "url": "https://news.ycombinator.com/item?id=50865757",
-   "score": 292,
+   "score": 296,
    "description": "",
    "article_url": "",
-   "comments": 363
+   "comments": 370
   },
   {
    "id": "hn-98d14b0902",
    "source": "hn",
    "title": "BMDS – Bare Metal Do Stuff",
    "url": "https://news.ycombinator.com/item?id=50870327",
-   "score": 57,
+   "score": 59,
    "description": "",
    "article_url": "https://github.com/jthwho/bmds",
    "comments": 13
@@ -1950,120 +1940,130 @@
    "source": "hn",
    "title": "Building a 3″ 1S Toothpick FPV Drone",
    "url": "https://news.ycombinator.com/item?id=50796581",
-   "score": 62,
+   "score": 63,
    "description": "",
    "article_url": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
    "comments": 18
-  },
-  {
-   "id": "hn-372201d55e",
-   "source": "hn",
-   "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-   "url": "https://news.ycombinator.com/item?id=50870425",
-   "score": 45,
-   "description": "",
-   "article_url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-   "comments": 17
-  },
-  {
-   "id": "hn-47fc7e34c8",
-   "source": "hn",
-   "title": "A Brain Tumor Patient's Journey",
-   "url": "https://news.ycombinator.com/item?id=50842627",
-   "score": 80,
-   "description": "",
-   "article_url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-   "comments": 13
   },
   {
    "id": "hn-cd84667d9a",
    "source": "hn",
    "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
    "url": "https://news.ycombinator.com/item?id=50871734",
-   "score": 86,
+   "score": 98,
    "description": "",
    "article_url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-   "comments": 54
+   "comments": 60
   },
   {
-   "id": "hn-e3005709d5",
+   "id": "hn-372201d55e",
    "source": "hn",
-   "title": "Where does P-256 live in a passport?",
-   "url": "https://news.ycombinator.com/item?id=50872367",
-   "score": 7,
+   "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+   "url": "https://news.ycombinator.com/item?id=50870425",
+   "score": 46,
    "description": "",
-   "article_url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
-   "comments": 0
-  },
-  {
-   "id": "hn-05c34e7e8c",
-   "source": "hn",
-   "title": "How Diplomats See the World",
-   "url": "https://news.ycombinator.com/item?id=50861500",
-   "score": 696,
-   "description": "",
-   "article_url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-   "comments": 175
-  },
-  {
-   "id": "hn-eb821d2986",
-   "source": "hn",
-   "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-   "url": "https://news.ycombinator.com/item?id=50869295",
-   "score": 59,
-   "description": "",
-   "article_url": "https://github.com/Pauli1Go/a12z-linux",
-   "comments": 8
-  },
-  {
-   "id": "hn-95d9afb0bf",
-   "source": "hn",
-   "title": "The Beauty of Curtis's Botanical Magazine",
-   "url": "https://news.ycombinator.com/item?id=50797621",
-   "score": 13,
-   "description": "",
-   "article_url": "https://blog.alexbeals.com/posts/curtis-botanical",
-   "comments": 0
-  },
-  {
-   "id": "hn-12d2159edb",
-   "source": "hn",
-   "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-   "url": "https://news.ycombinator.com/item?id=50868134",
-   "score": 85,
-   "description": "",
-   "article_url": "https://github.com/tuct/alpstuga-esphome",
-   "comments": 28
-  },
-  {
-   "id": "hn-e1a47097f2",
-   "source": "hn",
-   "title": "Stop the STOP CSAM Act",
-   "url": "https://news.ycombinator.com/item?id=50854703",
-   "score": 945,
-   "description": "",
-   "article_url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-   "comments": 297
+   "article_url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+   "comments": 17
   },
   {
    "id": "hn-be7376f721",
    "source": "hn",
    "title": "Unblockable Communication with Gravity [pdf]",
    "url": "https://news.ycombinator.com/item?id=50872467",
-   "score": 4,
+   "score": 7,
    "description": "",
    "article_url": "https://arxiv.org/abs/2511.16710",
+   "comments": 2
+  },
+  {
+   "id": "hn-47fc7e34c8",
+   "source": "hn",
+   "title": "A Brain Tumor Patient's Journey",
+   "url": "https://news.ycombinator.com/item?id=50842627",
+   "score": 82,
+   "description": "",
+   "article_url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+   "comments": 13
+  },
+  {
+   "id": "hn-05c34e7e8c",
+   "source": "hn",
+   "title": "How Diplomats See the World",
+   "url": "https://news.ycombinator.com/item?id=50861500",
+   "score": 698,
+   "description": "",
+   "article_url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "comments": 176
+  },
+  {
+   "id": "hn-12d2159edb",
+   "source": "hn",
+   "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+   "url": "https://news.ycombinator.com/item?id=50868134",
+   "score": 89,
+   "description": "",
+   "article_url": "https://github.com/tuct/alpstuga-esphome",
+   "comments": 29
+  },
+  {
+   "id": "hn-eb821d2986",
+   "source": "hn",
+   "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+   "url": "https://news.ycombinator.com/item?id=50869295",
+   "score": 61,
+   "description": "",
+   "article_url": "https://github.com/Pauli1Go/a12z-linux",
+   "comments": 9
+  },
+  {
+   "id": "hn-e3005709d5",
+   "source": "hn",
+   "title": "Where does P-256 live in a passport?",
+   "url": "https://news.ycombinator.com/item?id=50872367",
+   "score": 9,
+   "description": "",
+   "article_url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
    "comments": 0
+  },
+  {
+   "id": "hn-95d9afb0bf",
+   "source": "hn",
+   "title": "The Beauty of Curtis's Botanical Magazine",
+   "url": "https://news.ycombinator.com/item?id=50797621",
+   "score": 15,
+   "description": "",
+   "article_url": "https://blog.alexbeals.com/posts/curtis-botanical",
+   "comments": 0
+  },
+  {
+   "id": "hn-e1a47097f2",
+   "source": "hn",
+   "title": "Stop the STOP CSAM Act",
+   "url": "https://news.ycombinator.com/item?id=50854703",
+   "score": 951,
+   "description": "",
+   "article_url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "comments": 297
   },
   {
    "id": "hn-65af917ca2",
    "source": "hn",
    "title": "Show HN: No Slop UI",
    "url": "https://news.ycombinator.com/item?id=50865101",
-   "score": 133,
+   "score": 138,
    "description": "",
    "article_url": "https://no-slop-ui.dev/",
    "comments": 100
+  },
+  {
+   "id": "hn-53d9ddb67c",
+   "source": "hn",
+   "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+   "url": "https://news.ycombinator.com/item?id=50863119",
+   "score": 88,
+   "description": "",
+   "article_url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+   "comments": 45
   },
   {
    "id": "hn-363f08a854",
@@ -2080,20 +2080,10 @@
    "source": "hn",
    "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
    "url": "https://news.ycombinator.com/item?id=50866006",
-   "score": 110,
+   "score": 111,
    "description": "",
    "article_url": "https://github.com/dadanobel/ptolemy",
    "comments": 35
-  },
-  {
-   "id": "hn-53d9ddb67c",
-   "source": "hn",
-   "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-   "url": "https://news.ycombinator.com/item?id=50863119",
-   "score": 85,
-   "description": "",
-   "article_url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
-   "comments": 45
   },
   {
    "id": "github-55771da7c4",
@@ -2103,7 +2093,7 @@
    "score": 1274,
    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "language": "JavaScript",
-   "stars_total": 38031
+   "stars_total": 38036
   },
   {
    "id": "github-89d059bcae",
@@ -2113,7 +2103,7 @@
    "score": 649,
    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
    "language": "Rust",
-   "stars_total": 6088
+   "stars_total": 6090
   },
   {
    "id": "github-a1c280439b",
@@ -2123,7 +2113,7 @@
    "score": 927,
    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
    "language": "Python",
-   "stars_total": 24017
+   "stars_total": 24026
   },
   {
    "id": "github-c3ab68c466",
@@ -2133,7 +2123,7 @@
    "score": 1090,
    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
    "language": "Go",
-   "stars_total": 39399
+   "stars_total": 39408
   },
   {
    "id": "github-48d4d83b7b",
@@ -2153,7 +2143,7 @@
    "score": 1416,
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "language": "JavaScript",
-   "stars_total": 86386
+   "stars_total": 86395
   },
   {
    "id": "github-12790be219",
@@ -2163,7 +2153,7 @@
    "score": 607,
    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
    "language": "TypeScript",
-   "stars_total": 93624
+   "stars_total": 93628
   },
   {
    "id": "github-2693809b1e",
@@ -2173,7 +2163,7 @@
    "score": 229,
    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
    "language": "TypeScript",
-   "stars_total": 15565
+   "stars_total": 15568
   },
   {
    "id": "github-2586e7dba2",
@@ -2183,7 +2173,7 @@
    "score": 342,
    "description": "The agent that grows with you",
    "language": "Python",
-   "stars_total": 271191
+   "stars_total": 271193
   },
   {
    "id": "github-811c73b977",
@@ -2193,7 +2183,7 @@
    "score": 1109,
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "language": "JavaScript",
-   "stars_total": 210773
+   "stars_total": 210783
   },
   {
    "id": "github-78217d16ae",
@@ -2203,7 +2193,7 @@
    "score": 293,
    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
    "language": "Go",
-   "stars_total": 6340
+   "stars_total": 6343
   },
   {
    "id": "github-e76ca066ff",
@@ -2213,7 +2203,7 @@
    "score": 1618,
    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
    "language": "TypeScript",
-   "stars_total": 10043
+   "stars_total": 10054
   },
   {
    "id": "security_aikido-7363b6b6ba",
