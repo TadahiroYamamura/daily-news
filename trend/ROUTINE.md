@@ -1,8 +1,18 @@
 毎朝のITトレンドレポートを作り、Dropboxに保存する。取得はGitHub Actionsが済ませているので、ここでは採点とレポートの組み立てだけを行う。
 
 ## 1. 取得結果を用意する
-1. `git clone --depth 1 https://github.com/TadahiroYamamura/daily-news` で作業用に取得する。
-2. 今日の日付 D（Asia/Tokyo、YYYY-MM-DD）について `data/raw/D.json` があるか確かめる。なければ5分おきに `git pull` して最大30分待つ。それでもなければ手順5へ進み、「今日の取得結果がまだありません」と報告して終える。
+1. 今日の日付 D（Asia/Tokyo、YYYY-MM-DD）を決め、リポジトリから使う3ファイル（`trend/report.py`、`PROFILE.md`、`data/raw/D.json`）だけを取得する。
+
+```sh
+rm -rf /tmp/daily-news
+git clone -q --depth 1 --filter=blob:none --no-checkout https://github.com/TadahiroYamamura/daily-news /tmp/daily-news
+cd /tmp/daily-news
+git sparse-checkout set --no-cone /trend/report.py /PROFILE.md /data/raw/D.json
+git checkout -q
+```
+
+2. `data/raw/D.json` がなければ、5分待って手順1をやり直す。最初の取得から30分たってもなければ手順5へ進み、「今日の取得結果がまだありません」と報告して終える。
+3. 以降のコマンドは `/tmp/daily-news` で実行する。
 
 ## 2. 採点する
 1. `python3 trend/report.py todo data/raw/D.json > /tmp/todo.json` を実行し、出力を読む。
