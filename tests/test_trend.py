@@ -24,6 +24,7 @@ HATENA_RSS = """<?xml version="1.0" encoding="UTF-8"?>
 
 HATENA_HTML = """<div class="entrylist-contents-main">
 <h3 class="entrylist-contents-title"><a href="https://example.com/a" title="記事A" class="js-keyboard-openable">記事A</a></h3>
+<p class="entrylist-contents-description">説明 <b>A</b></p>
 <span class="entrylist-contents-users"><a href="/entry/s/example.com/a"><span>400</span> users</a></span>
 </div>
 <div class="entrylist-contents-main">
@@ -37,7 +38,9 @@ RSS2 = """<rss version="2.0"><channel>
 </channel></rss>""".encode()
 
 GH_HTML = """<article class="Box-row">
-<h2 class="h3 lh-condensed"><a data-view-component="true" href="/octo/tool" class="Link">octo / tool</a></h2>
+<h2 class="h3 lh-condensed">
+<svg></svg>
+<a data-view-component="true" href="/octo/tool" class="Link">octo / tool</a></h2>
 <p class="col-9 color-fg-muted my-1 tmp-pr-4">A &amp; B tool</p>
 <span itemprop="programmingLanguage">TypeScript</span>
 <a href="/octo/tool/stargazers" class="Link"> <svg></svg> 12,345 </a>
@@ -55,6 +58,7 @@ class FetchTest(unittest.TestCase):
     def test_parse_hatena_html(self):
         e = fetch.parse_hatena_html(HATENA_HTML)
         self.assertEqual([(x["url"], x["bookmarkcount"]) for x in e], [("https://example.com/a", 400), ("https://example.com/c", 1234)])
+        self.assertEqual(e[0]["description"], "説明 A")
 
     def test_hatena_merges_categories_and_keeps_max(self):
         def get(url):

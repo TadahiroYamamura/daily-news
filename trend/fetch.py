@@ -147,6 +147,8 @@ class _HatenaListParser(HTMLParser):
         self._in_title = False
         self._in_users = False
         self._users_buf = ""
+        self._in_desc = False
+        self._desc_buf = ""
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -156,6 +158,9 @@ class _HatenaListParser(HTMLParser):
         elif tag == "a" and self._in_title and a.get("href", "").startswith("http"):
             self.entries.append({"url": a["href"], "title": a.get("title") or "", "bookmarkcount": None})
             self._in_title = False
+        elif "entrylist-contents-description" in cls and self.entries:
+            self._in_desc = True
+            self._desc_buf = ""
         elif "entrylist-contents-users" in cls and self.entries:
             self._in_users = True
             self._users_buf = ""
@@ -163,8 +168,14 @@ class _HatenaListParser(HTMLParser):
     def handle_data(self, data):
         if self._in_users:
             self._users_buf += data
+        if self._in_desc:
+            self._desc_buf += data
 
     def handle_endtag(self, tag):
+        if self._in_desc and tag in ("p", "div"):
+            if not self.entries[-1].get("description"):
+                self.entries[-1]["description"] = re.sub(r"\s+", " ", self._desc_buf).strip()[:300]
+            self._in_desc = False
         if self._in_users and tag == "a":
             m = re.search(r"(\d[\d,]*)", self._users_buf)
             if m and self.entries[-1]["bookmarkcount"] is None:
@@ -270,7 +281,7 @@ def parse_github_trending(raw):
     text = raw.decode("utf-8", "replace")
     items = []
     for block in re.split(r'<article class="Box-row', text)[1:]:
-        m = re.search(r'<h2[^>]*>\s*<a[^>]*href="/([^"/]+/[^"/]+)"', block)
+        m = re.search(r'<h2[^>]*>.*?href="/([^"/?#]+/[^"/?#]+)"', block, re.S)
         if not m:
             continue
         repo = m.group(1)
@@ -294,10 +305,13 @@ def parse_github_trending(raw):
 
 
 def fetch_github(_ctx):
-    items = parse_github_trending(http_get(GH_TRENDING_URL))
+    raw = http_get(GH_TRENDING_URL)
+    items = parse_github_trending(raw)
     if not items:
         raise RuntimeError("0件(ページ構造が変わった可能性)")
-    return items, []
+    blocks = raw.decode("utf-8", "replace").count('<article class="Box-row')
+    warnings = [f"{blocks}件中{len(items)}件しか読めなかった"] if blocks != len(items) else []
+    return items, warnings
 
 
 # ---------- セキュリティブログ ----------
