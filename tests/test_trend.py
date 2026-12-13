@@ -128,15 +128,19 @@ def scores_fixture():
 class ReportTest(unittest.TestCase):
     def test_render(self):
         prev = {"items": [{"url": "https://example.com/a"}]}
-        md = report.render(raw_fixture(), scores_fixture()["scores"], prev)
-        self.assertIn("1. [記事A](https://example.com/a) (400 users) (継続) - 説明A", md)
-        self.assertIn("(Zennでも人気)", md)
-        self.assertNotIn("zenn.dev/u/articles/x) (90 likes)", md)
-        self.assertIn("| [HNで紹介: x\\|y](https://news.ycombinator.com/item?id=1) | 300pt | ★★ | OSS | メモ\\|HN |", md)
-        self.assertIn("| [octo/tool](https://github.com/octo/tool) | +1024 stars | TypeScript | ★★★ | メモG |", md)
-        self.assertIn("- [npmワーム](https://sec.example/new) (aikido, 2026-12-12) - サプライチェーン", md)
-        self.assertIn("はてブIT（一部）: エンジニア: HTTP Error 503", md)
-        self.assertTrue(md.startswith("---\ndate: 2026-12-13\n"))
+        files = report.render(raw_fixture(), scores_fixture()["scores"], prev)
+        self.assertEqual(set(files), {"trend.md", "hatena.md", "zenn.md", "hn.md", "github.md", "security.md"})
+        summary, hatena = files["trend.md"], files["hatena.md"]
+        self.assertIn("1. [記事A](https://example.com/a) (400 users) (継続) ★★★ - 説明A", hatena)
+        self.assertIn("(Zennでも人気)", hatena)
+        self.assertNotIn("zenn.dev/u/articles/x", files["zenn.md"])
+        self.assertIn("| [HNで紹介: x\\|y](https://news.ycombinator.com/item?id=1) | 300pt | ★★ | OSS | メモ\\|HN |", summary)
+        self.assertIn("| [octo/tool](https://github.com/octo/tool) | +1024 stars | TypeScript | ★★★ | メモG |", summary)
+        self.assertIn("- [npmワーム](https://sec.example/new) (aikido, 2026-12-12) - サプライチェーン", summary)
+        self.assertIn("全2件: hatena.md", summary)
+        self.assertIn("はてブIT（一部）: エンジニア: HTTP Error 503", summary)
+        self.assertNotIn("説明A", summary)
+        self.assertTrue(summary.startswith("---\ndate: 2026-12-13\nkind: summary\n"))
 
     def test_validate_reports_problems(self):
         items, _ = report.visible_items(raw_fixture())
@@ -155,8 +159,9 @@ class ReportTest(unittest.TestCase):
         (tmp / "scores.json").write_text(json.dumps(scores_fixture()), encoding="utf-8")
         todo = json.loads(subprocess.check_output([sys.executable, str(ROOT / "trend/report.py"), "todo", str(tmp / "raw.json")]))
         self.assertEqual(len(todo["items"]), 6)
-        md = subprocess.check_output([sys.executable, str(ROOT / "trend/report.py"), "render", str(tmp / "raw.json"), str(tmp / "scores.json")], text=True)
-        self.assertIn("# トレンドネタ: 2026-12-13", md)
+        subprocess.check_call([sys.executable, str(ROOT / "trend/report.py"), "render", str(tmp / "raw.json"), str(tmp / "scores.json"), "--out-dir", str(tmp / "out")])
+        self.assertIn("# トレンドネタ: 2026-12-13", (tmp / "out" / "trend.md").read_text(encoding="utf-8"))
+        self.assertTrue((tmp / "out" / "security.md").exists())
 
 
 if __name__ == "__main__":

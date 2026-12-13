@@ -5,7 +5,7 @@
 | 時刻(JST) | 実行場所 | やること |
 |---|---|---|
 | 6:17 | GitHub Actions (`.github/workflows/fetch-trend.yml`) | `trend/fetch.py` で全ソースを取得し `data/raw/YYYY-MM-DD.json` をコミット |
-| 7:00 | Claudeの定期実行(指示文は `trend/ROUTINE.md`) | clone → `report.py todo` → AIが `scores.json` を書く → `report.py render` → Dropbox `/daily-news/YYYYMMDD-trend.md` |
+| 7:00 | Claudeの定期実行(指示文は `trend/ROUTINE.md`) | clone → `report.py todo` → AIが `scores.json` を書く → `report.py render` → Dropbox `/daily-news/YYYYMMDD/` に6ファイル |
 
 Claudeのクラウド実行環境からは各サイトに直接接続できない(ネットワーク設定で拒否される)ため、取得だけをActionsに分けている。
 
@@ -25,7 +25,7 @@ Claudeのクラウド実行環境からは各サイトに直接接続できな�
 {"scores": {"<id>": {"interest": 3, "category": "AI", "memo": "発信に使えるポイント", "title_ja": "英語ソースのみ", "desc_ja": "GitHubの説明文のみ"}}}
 ```
 
-`report.py render` が欠け・範囲外・未知のidを検出したら終了コード2で止まる。並び順・重複(はてブと同じURLのZenn記事はZenn側から外す)・前日との(継続)判定・書式はスクリプト側で決める。
+`report.py render --out-dir DIR` は概要 `trend.md` と情報源ごとの全エントリー `hatena.md` `zenn.md` `hn.md` `github.md` `security.md` を書き出す。欠け・範囲外・未知のidを検出したら終了コード2で止まる。並び順・重複(はてブと同じURLのZenn記事はZenn側から外す)・前日との(継続)判定・書式はスクリプト側で決める。
 
 ## テスト
 
