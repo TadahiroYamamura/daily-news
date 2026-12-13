@@ -16,7 +16,7 @@ from pathlib import Path
 
 CATEGORIES = ["AI", "セキュリティ", "OSS", "個人開発・SaaS", "キャリア", "JS/TS", "技術一般", "その他"]
 STARS = {3: "★★★", 2: "★★", 1: "★"}
-ENGLISH_SOURCES = {"hn", "github", "security"}
+TRANSLATE_TITLE = {"hn", "security"}  # GitHubはリポジトリ名なので訳さない
 SECTION_SOURCES = ["hatena", "zenn", "hn", "github", "security"]
 SOURCE_NAMES = {
     "hatena": "はてブIT",
@@ -55,8 +55,11 @@ def cmd_todo(args):
         entry = {"id": it["id"], "source": it["source"], "title": it["title"]}
         if it.get("description"):
             entry["description"] = it["description"]
-        if it["source"] in ENGLISH_SOURCES:
-            entry["needs"] = ["title_ja"] + (["desc_ja"] if it["source"] == "github" and it.get("description") else [])
+        needs = (["title_ja"] if it["source"] in TRANSLATE_TITLE else []) + (
+            ["desc_ja"] if it["source"] == "github" and it.get("description") else []
+        )
+        if needs:
+            entry["needs"] = needs
         todo.append(entry)
     json.dump({"categories": CATEGORIES, "items": todo}, sys.stdout, ensure_ascii=False, indent=1)
     print()
@@ -76,7 +79,7 @@ def validate(items, scores):
             errors.append(f"{it['id']}: category は {CATEGORIES} のどれか")
         if s.get("interest") in (2, 3) and not (s.get("memo") or "").strip():
             errors.append(f"{it['id']}: ★★以上は memo が必須")
-        if it["source"] in ENGLISH_SOURCES and not (s.get("title_ja") or "").strip():
+        if it["source"] in TRANSLATE_TITLE and not (s.get("title_ja") or "").strip():
             errors.append(f"{it['id']}: title_ja が必須")
         if it["source"] == "github" and it.get("description") and not (s.get("desc_ja") or "").strip():
             errors.append(f"{it['id']}: desc_ja が必須")
