@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
- "fetched_at": "2026-12-13T04:03:10.970684+00:00",
- "security_since": "2026-12-11T04:03:10.970684+00:00",
+ "fetched_at": "2026-12-13T04:03:41.852455+00:00",
+ "security_since": "2026-12-11T04:03:41.852455+00:00",
  "sources": {
   "hatena": {
    "ok": true,
@@ -1866,6 +1866,16 @@
    "comments": 5
   },
   {
+   "id": "hn-66fb9c660f",
+   "source": "hn",
+   "title": "Teaching distributed SQLite to agree on what time it is",
+   "url": "https://news.ycombinator.com/item?id=50825662",
+   "score": 16,
+   "description": "",
+   "article_url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+   "comments": 0
+  },
+  {
    "id": "hn-ef7f20b211",
    "source": "hn",
    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
@@ -1874,16 +1884,6 @@
    "description": "",
    "article_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
    "comments": 89
-  },
-  {
-   "id": "hn-66fb9c660f",
-   "source": "hn",
-   "title": "Teaching distributed SQLite to agree on what time it is",
-   "url": "https://news.ycombinator.com/item?id=50825662",
-   "score": 15,
-   "description": "",
-   "article_url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
-   "comments": 0
   },
   {
    "id": "hn-bd44df175f",
@@ -2123,7 +2123,7 @@
    "score": 1090,
    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
    "language": "Go",
-   "stars_total": 39389
+   "stars_total": 39390
   },
   {
    "id": "github-48d4d83b7b",
@@ -2143,7 +2143,7 @@
    "score": 1416,
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "language": "JavaScript",
-   "stars_total": 86377
+   "stars_total": 86378
   },
   {
    "id": "github-12790be219",
@@ -2183,7 +2183,7 @@
    "score": 1109,
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "language": "JavaScript",
-   "stars_total": 210761
+   "stars_total": 210762
   },
   {
    "id": "github-78217d16ae",
