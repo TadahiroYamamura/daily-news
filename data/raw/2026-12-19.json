@@ -1,0 +1,2249 @@
+{
+ "date": "2026-12-19",
+ "fetched_at": "2026-12-19T00:33:38.488900+00:00",
+ "security_since": "2026-12-18T11:17:21.520119+00:00",
+ "sources": {
+  "hatena": {
+   "ok": true,
+   "count": 138,
+   "warnings": []
+  },
+  "zenn": {
+   "ok": true,
+   "count": 20,
+   "warnings": []
+  },
+  "hn": {
+   "ok": true,
+   "count": 30,
+   "warnings": []
+  },
+  "github": {
+   "ok": true,
+   "count": 13,
+   "warnings": []
+  },
+  "security": {
+   "ok": true,
+   "count": 1,
+   "warnings": []
+  }
+ },
+ "items": [
+  {
+   "id": "hatena-73641b2ea1",
+   "source": "hatena",
+   "title": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった",
+   "url": "https://anond.hatelabo.jp/20261205023035",
+   "score": 107,
+   "description": "SNSで大流行したブラウザの人生シミュレーション『80億分の1（1 in 8 Billion）』。 国連やWHOの統計をもとに、地球のどこかにランダムで生まれて一生を見届けるだけのシンプルなゲームだが、広告もPR案件も一切なしで、ピーク時は同時接続12万人に達したらしい。 どうやってあんなに広がったのか気になって、作者の制作...",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-5a77f8cdd4",
+   "source": "hatena",
+   "title": "GitHub - anthropics/rattle",
+   "url": "https://github.com/anthropics/rattle",
+   "score": 46,
+   "description": "Rattle is a Rust-like, dependently-typed language with the following goals: Correctness: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor. It includes memory safety by default but scales up to function...",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-27fb216c0b",
+   "source": "hatena",
+   "title": "2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
+   "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
+   "score": 44,
+   "description": "1.はじめに 国内の企業等の組織の皆様が年末年始の長期休暇を迎えるに当たり、長期休暇期間中に必要となるセキュリティ対策についてご案内します。長期休暇期間中は、システム管理者をはじめとする関係者が長期間不在となるなど、通常とは異なる体制となることが想定されます。その間にセキュリティインシデントが発生し...",
+   "hatena_categories": [
+    "IT総合",
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-951e473787",
+   "source": "hatena",
+   "title": "GitHub Apps now trust Actions workflows as credentials",
+   "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+   "score": 16,
+   "description": "ReleaseDecember 18, 2026•2 minutes read GitHub Apps now trust Actions workflows as credentials As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can use...",
+   "hatena_categories": [
+    "IT総合",
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-ec770b27d2",
+   "source": "hatena",
+   "title": "AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog",
+   "url": "https://engineers.ntt.com/entry/202612-cognium-world-model/entry",
+   "score": 29,
+   "description": "運用を自律化するには、AIエージェントが操作の結果を事前に試せる「運用対象の動かせるコピー」が必要だと考えています。 この記事では、そのコピーである世界モデルをどう作り、何に答えさせているのかを紹介します。 全2回の連載の1回目です。 はじめに AIエージェントに運用を任せるときの3つの壁 世界モデルの層と...",
+   "hatena_categories": [
+    "IT総合",
+    "プログラミング",
+    "AI・機械学習",
+    "AI・機械学習",
+    "はてなブログ（テクノロジー）",
+    "はてなブログ（テクノロジー）",
+    "セキュリティ技術",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-30be574f63",
+   "source": "hatena",
+   "title": "Introducing Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "score": 28,
+   "description": "Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security...",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-77f4f7ed8a",
+   "source": "hatena",
+   "title": "置き配後の盗難、原則として宅配業者の補償対象外 国交省が指針",
+   "url": "https://japan.cnet.com/article/35256619/",
+   "score": 28,
+   "description": "国土交通省は12月18日、受取人の指定通りに「置き配」した荷物が盗まれても、宅配業者は原則として補償しないとの指針を公表した。玄関先など指定の場所に荷物を置いた時点で、受取人への引き渡しが完了するためだ。",
+   "hatena_categories": [
+    "IT総合"
+   ]
+  },
+  {
+   "id": "hatena-e75faa8c8e",
+   "source": "hatena",
+   "title": "窓の杜の歌が10秒で完成！ 日本語で歌うローカル作曲AI「ACE Music v1 Flash」【使ってわかるAI PC】",
+   "url": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2166137.html",
+   "score": 17,
+   "description": "",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-0d39e7b449",
+   "source": "hatena",
+   "title": "カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止 - 日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/",
+   "score": 12,
+   "description": "カバヤ食品（岡山市）は18日、同社が運用するサーバーに外部から不正アクセスがあったと発表した。被害拡大防止のためネットワークを遮断し、主力の「タフグミ」を含む全商品の出荷を停止した。17日午前8時ごろに外部からの不正アクセスを確認し、基幹システムと関連するネットワークを遮断した。オンライン受注",
+   "hatena_categories": [
+    "IT総合",
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-60d92eb7bf",
+   "source": "hatena",
+   "title": "「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ",
+   "url": "https://www.family.co.jp/info/info_20261218.html",
+   "score": 9,
+   "description": "「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ 2026年12月18日 お客さま各位 株式会社ファミリーマート シャープマーケティングジャパン株式会社 このたび、株式会社ファミリーマートが、シャープマーケティングジャパン株式会社のネッ...",
+   "hatena_categories": [
+    "IT総合",
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-97a5380c1a",
+   "source": "hatena",
+   "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
+   "score": 6,
+   "description": "",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-a0bbcf7c42",
+   "source": "hatena",
+   "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+   "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+   "score": 63,
+   "description": "こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました[1]。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web...",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-63c568c82b",
+   "source": "hatena",
+   "title": "1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を",
+   "url": "https://ascii.jp/elem/000/004/462/4462158/",
+   "score": 183,
+   "description": "パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力す...",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習",
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-df185622f8",
+   "source": "hatena",
+   "title": "GitHub - jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "score": 9,
+   "description": "No modem chip. No SIM card. A real mobile network and real data. Any ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board, built around an ESP32-S3-WROOM-1U; its extra parts only helped debugging. Tried another board? Tell us. An ESP32-S3 normally does Wi-Fi and Blue...",
+   "hatena_categories": [
+    "IT総合"
+   ]
+  },
+  {
+   "id": "hatena-ea1cc6005f",
+   "source": "hatena",
+   "title": "1Password Autofill Leaked Name, Email & Card Digits",
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "score": 15,
+   "description": "1Password's Autofill Menu Leaked Your Name, Email and Card Digits to Any Web PageDecember 17, 2026 We found that 1Password's autofill menu leaked your name, your email addresses and the first and last four digits of every saved card to any web page you visited while your vault was unlocked. A pag...",
+   "hatena_categories": [
+    "IT総合",
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-dd62fa961e",
+   "source": "hatena",
+   "title": "ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93978",
+   "score": 87,
+   "description": "ファミリーマートは、スマートフォンのアプリで登録した写真や書類などを店舗のコピー機で印刷できるサービスが不正アクセスを受け、36万件あまりの印刷データが漏えいしたおそれがあると発表しました。 漏えい…",
+   "hatena_categories": [
+    "IT総合"
+   ]
+  },
+  {
+   "id": "hatena-eab8cf3264",
+   "source": "hatena",
+   "title": "フィジカルAI 「ノエトラ」 初めての言語モデルを公開 | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93748",
+   "score": 5,
+   "description": "自律的に判断してロボットを動かすフィジカルAIの開発に向けて、国内企業40社あまりが設立したノエトラは18日、初めての成果として日本語の性能などに優れた2種類の言語モデルを公開しました。 ノエトラ…",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-4913f3ea6d",
+   "source": "hatena",
+   "title": "カバヤ食品に不正アクセス 全商品の出荷停止（共同通信） - Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/d606ca62d47b42e935dca94e837ba969ab2f24ca",
+   "score": 6,
+   "description": "菓子メーカーのカバヤ食品（岡山市）は18日、同社が運用するサーバーが不正アクセスを受けたと発表した。被害拡大防止のために基幹システムを停止したため、「タフグミ」など全商品の出荷を停止した。外部の専門機関と連携し、個人情報の流出の有無などについて調査している。 17日午前8時ごろ、同社が運用するサーバー...",
+   "hatena_categories": [
+    "IT総合",
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-5ab99b7309",
+   "source": "hatena",
+   "title": "iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog",
+   "url": "https://techblog.goinc.jp/entry/2026/12/20/090000",
+   "score": 6,
+   "description": "こんにちは！タクシーアプリ『GO』のiOS版を開発している和尚です。 GO Tech Blogでは初めまして！ さっそくですが、今回はアプリ内のデバッグ機能をCodexやClaude CodeといったAIエージェントから操作できるようにした話を書いていきたいと思います。 この記事で話したいこと ここ一年の開発プロセスの変わりようには、...",
+   "hatena_categories": [
+    "IT総合",
+    "プログラミング",
+    "プログラミング",
+    "AI・機械学習",
+    "AI・機械学習",
+    "はてなブログ（テクノロジー）",
+    "はてなブログ（テクノロジー）",
+    "セキュリティ技術",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-7579a7bf0f",
+   "source": "hatena",
+   "title": "2026年のローカルLLMまとめ - きしだのHatena",
+   "url": "https://nowokay.hatenablog.com/entry/2026/12/18/030822",
+   "score": 258,
+   "description": "今年のローカルLLMをふりかえります 生成AI Advent Calendar 2026の7日目の記事です(10日遅れ)。 https://adventar.org/calendars/12942 今年はローカルLLMが一番面白かった年になるんじゃないかなと思います。あとで並べますが、40モデルくらい紹介記事かいてますね。 使えるようになったと思っていたら、実務向けにな...",
+   "hatena_categories": [
+    "IT総合",
+    "プログラミング",
+    "AI・機械学習",
+    "AI・機械学習",
+    "はてなブログ（テクノロジー）",
+    "はてなブログ（テクノロジー）",
+    "セキュリティ技術",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-51d2ed692f",
+   "source": "hatena",
+   "title": "2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に。でも問題は“見せ方”にもありそう - AUTOMATON",
+   "url": "https://automaton-media.com/articles/newsjp/20261218-485974/",
+   "score": 26,
+   "description": "2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に。でも問題は“見せ方”にもありそう Redditにて、2年間かけて開発してきたゲームを「AI slop」だと決めつけられた開発者の投稿が話題となっている。共感が寄せられる一方で、開発者の「見せ方」にも問題があると指摘する声もみられる。 海外掲示板Re...",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-cf99303c2a",
+   "source": "hatena",
+   "title": "サーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+   "score": 36,
+   "description": "「.jp」ドメインを管理する日本レジストリサービス（JPRS）は12月18日、19日に予定していたサーバ証明書の失効について、一部を22日まで延期すると発表した。対象の中に、人命や重要インフラなどに重大な影響を及ぼしかねない証明書が混じっている可能性があることを踏まえ、利用状況を精査するための延期だという。 サ...",
+   "hatena_categories": [
+    "IT総合",
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-229db59710",
+   "source": "hatena",
+   "title": "AIツールをガンガン使って研究する（2026年版） - 実践的倫理学",
+   "url": "https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407",
+   "score": 20,
+   "description": "この記事は、生成AIアドベントカレンダー2026の18日目の記事である。また、本記事はタイポ修正を除きすべて人間の手で書かれている。 本記事ではAIをガンガン使って研究している私のAI環境を紹介する（「ガンガン研究する」ではない）。昨年の12月も同様の記事を書いた。（昨年と大幅に状況が変わった様子がよくわかると...",
+   "hatena_categories": [
+    "IT総合",
+    "AI・機械学習",
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-b09930c387",
+   "source": "hatena",
+   "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい JRE IDによるログインや一部機能が停止中",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+   "score": 153,
+   "description": "",
+   "hatena_categories": [
+    "IT総合"
+   ]
+  },
+  {
+   "id": "hatena-e11d5b28f1",
+   "source": "hatena",
+   "title": "「VirtualBox」元開発者が“新しい名前”での存続を検討、『消えてしまうのは見たくない』／Oracleの公式声明ではないが……期待できそう【やじうまの杜】",
+   "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166091.html",
+   "score": 28,
+   "description": "",
+   "hatena_categories": [
+    "IT総合",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-be36be2512",
+   "source": "hatena",
+   "title": "Claude Codeの2026年の振り返りと、2027年の展望",
+   "url": "https://speakerdeck.com/oikon48/claude-code-2026-2027",
+   "score": 19,
+   "description": "Oikonさんと振り返る！2026年のClaude Codeと、 2027年の備え https://findy.connpass.com/event/414147/",
+   "hatena_categories": [
+    "IT総合"
+   ]
+  },
+  {
+   "id": "hatena-3d3726e368",
+   "source": "hatena",
+   "title": "30分でわかるデータ指向アプリケーションデザイン 第2版",
+   "url": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
+   "score": 113,
+   "description": "クラウドネイティブ ローカルディスクだけではなく、オブジェクトストアの上にデータシステムを組み立てる考え方を全体に織り込む 全面的に書き直し 一貫性と合意の章（第10章）はほぼ全面的に。原書は約60ページ増えた 追加された話題 同期エンジンとローカルファースト、ワークフローエンジンと耐久性のある実行、形式...",
+   "hatena_categories": [
+    "IT総合"
+   ]
+  },
+  {
+   "id": "hatena-a65837c18b",
+   "source": "hatena",
+   "title": "「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」 LINEヤフーが告知を修正【更新】",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
+   "score": 156,
+   "description": "LINEヤフーは12月18日、前日付で公表していた、「Yahoo! JAPAN IDの新規登録時にLINEアカウントとの連携を原則必要にした」との告知文を修正し、「Yahoo! JAPAN ID新規登録時にLINEアカウントとの連携をおすすめしております（必須ではありません）」との表現に変更した。 17日付の「原則必要にした」との表現は「誤解を...",
+   "hatena_categories": [
+    "IT総合"
+   ]
+  },
+  {
+   "id": "hatena-e17c840d84",
+   "source": "hatena",
+   "title": "小型立体ディスプレイと新オーディオ技術。ソニーが狙う「ビジネスのタネ」【西田宗千佳のRandomTracking】",
+   "url": "https://av.watch.impress.co.jp/docs/series/rt/2165075.html",
+   "score": 12,
+   "description": "",
+   "hatena_categories": [
+    "IT総合"
+   ]
+  },
+  {
+   "id": "hatena-20c4d48b98",
+   "source": "hatena",
+   "title": "Yahoo! JAPAN ID、新規登録にLINEアカウントが原則必須に",
+   "url": "https://japan.cnet.com/article/35256616/",
+   "score": 18,
+   "description": "LINEを使っている人は、普段使っているLINEアカウントでログインして手続きを進める。アカウントを持っていない人は、LINEアプリをインストールし、アカウントを新たに作成する。Yahoo! JAPAN IDの登録と同時に連携が完了する。 LINEヤフーは2023年10月、利用者が任意で設定できる仕組みとして両サービスのアカウント連...",
+   "hatena_categories": [
+    "IT総合"
+   ]
+  },
+  {
+   "id": "hatena-1fca3b39e0",
+   "source": "hatena",
+   "title": "[AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました | Amazon Web Services",
+   "url": "https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/",
+   "score": 76,
+   "description": "は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-1787ecb584",
+   "source": "hatena",
+   "title": "これ、Microsoft純正で無料なの？MicrosoftのOSSで仕事が楽になりそうなものを3つピックアップ - Qiita",
+   "url": "https://qiita.com/katohiro_fi/items/10c6b735f86e9659b9a0?utm_campaign=popular_items&utm_medium=twitter&utm_source=buffer",
+   "score": 42,
+   "description": "きっかけは MCT の研修で教わった PowerToys 私は2026年9月に MCT（Microsoft Certified Trainer）になりました（Credly のバッジ） MCT は Microsoft の公式トレーニングを教える講師のプログラムです。 MCT になるにはMicrosoft認定資格のBusiness Level（AB-730 か AB-731）を持った上で「MCT オンボーディング エクスペリエンス」という3日間の研修を修了する必要があります。 既存の MCT の人が講師として丁寧に教えてくれます。 公式サイト上では英語だけで開かれているという記載がありますが、メー",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-44b565379e",
+   "source": "hatena",
+   "title": "iPhone Duoで、いつでもどこでも使える開発環境を作ってみた - Mobile Factory Tech Blog",
+   "url": "https://tech.mobilefactory.jp/entry/2026/12/17/150000",
+   "score": 20,
+   "description": "これはモバイルファクトリー Advent Calendar 2026 17日目の記事です。 こんにちは。駅メモ！開発チームエンジニアの id:maeken2010 です。 この記事では、iPhone Duoを持ち運べる開発環境として使うために実践したことを紹介します。 iPhone Duo から自宅の Mac につないで、カフェでも電車の中でも、すぐに開いて開発できる環境を作るのが目標です。ノート PC や iPad でも同じことはできますが、スマホならいつも持ち歩いていますし、電車の中やカフェの小さい机でもすぐ開いて使えます。 iPhone Duoを手に入れてからまだ日が浅いので、うまくいっ",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-c8ae0b74fa",
+   "source": "hatena",
+   "title": "Rex というターミナルが最高だった",
+   "url": "https://tellme.tokyo/post/2026/12/16/rex/",
+   "score": 200,
+   "description": "Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に移行して良かったところと、気になったところを書いてみる。 Rex はあくまでターミナル 最近は、Orca、Paseo、T3 Code のように、coding agent を組み込んだ GUI のアプリがいくつも出てきている。エージェントとの会話や差分、worktree がアプリの画面に並んでいて、エ",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-e1b04da98e",
+   "source": "hatena",
+   "title": "Rethinking Claude Code best practices / claude.dev Blog",
+   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+   "score": 137,
+   "description": "Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. Now they're a lot more about your setup. Models have gotten really good at underst",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-6d0463a327",
+   "source": "hatena",
+   "title": "ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能",
+   "url": "https://gigazine.net/news/20261217-comfy-tatami/",
+   "score": 19,
+   "description": "画像生成AIや動画生成AIの実行アプリとして人気を集めているComfyUIの開発企業が、同社初の独自開発モデル「Comfy Tatami」を2026年12月16日に公開しました。Comfy Tatamiはテキストや画像を入力してPBRマテリアルを生成することができます。 Comfy Tatami — PBR material estimation in ComfyUI https://comfy.org/comfy-tatami/ Introducing Comfy Tatami, our first in-house open-weight model. Model highlights: ",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-fd899f993e",
+   "source": "hatena",
+   "title": "Software Factoryも形式検証も必要ありません",
+   "url": "https://shuymn.me/posts/2026-12-17-rethinking-software-factory",
+   "score": 65,
+   "description": "最近、開発ループ全体をクラウド基盤やハーネスで自律化する「Software Factory」や、LLMが書くコードの正しさを機械的に保証しようという形式検証の話題をよく目にする。どちらも個々の技術としては面白いのだが、今のソフトウェアエンジニアリング全体がこぞってそちらへ向かっている空気にはどうも納得がいっていない。解こうとしている問題の設定自体がズレているように見えるからだ。 このモヤモヤを考えていたとき、Programming as Theory Building1、No Silver Bullet2におけるAccidental ComplexityとEssential Complexit",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-e5c915a955",
+   "source": "hatena",
+   "title": "30年以上の時を越えた『エストポリス伝記 I&II』復刻の舞台裏──2年かけて契約関係をクリア、遠方の倉庫からのソースコード発掘、そしてエムツー解析班が難解なデータを解読するまでの記録",
+   "url": "https://news.denfaminicogamer.jp/interview/261217e",
+   "score": 78,
+   "description": "取材の席に広げられたのは、色褪せた紙資料だった──。 いまから35年前、当時20代半ばだった若きクリエイター・宮田正英氏が綴った『エストポリス伝記』の企画書である。 そこには、シリーズを3部作として作る構想も記されていた。 1993年に『1』、1995年に『2』が、スーパーファミコン用のRPGとしてタイトーから発売される。しかし物語を締めくくるはずだった3作目は、開発の途中で発売元の日本フレックスが突然倒産し、そのまま幻の作品となった。 2作の発売から30年以上の歳月が流れ……。ときは2026年。 『1』と『2』をセットにした『エストポリス伝記 I&II』の復刻が報じられた。発売は2027年4",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-0336490964",
+   "source": "hatena",
+   "title": "[みんなのケータイ]なぜライターは自分用のテキストエディタを作るのか。それは茨の道だというのに",
+   "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2164566.html",
+   "score": 57,
+   "description": "",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-874c68b7ec",
+   "source": "hatena",
+   "title": "AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ",
+   "url": "https://tjo.hatenablog.com/entry/2026/12/16/180000",
+   "score": 110,
+   "description": "今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は失業する・しない」とか「お前は失業する・しない」とか「俺は失業しないために〇〇をしている」みたいな議論をした方がまだ何ぼか建設的なのではと思う— TJO (@TJO_datasci) 2026年12月13日 こんなことを呟いたら微妙に伸びてしまったので、方針転換して「AIエージェント時代に自分が何",
+   "hatena_categories": [
+    "プログラミング",
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-7770d558c4",
+   "source": "hatena",
+   "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/2",
+   "score": 37,
+   "description": "不具合連発で疲弊――稼働後に待っていた「保守地獄」 鈴木氏は、深夜も、家族と出かける休日も、Claude Codeに指示を出し続けた。米OpenAIの「Codex」にもコードを見せ、Claude Codeの修正案について意見を求めた。鈴木氏の印象では、Claude Codeは「良くも悪くもおせっかい」で、Codexは「比較的愚直に取り組む」という。それぞれの特性を踏まえ、場面に応じて使い分けた。 試作の出来がよく、実務向けに仕上げるのも難しくないと見込んだ鈴木氏は、「9割完成した」と感じた段階で職員に公開した。資料の振り分けや読み取りだけでも手間は減る。まず職員に使ってもらい、意見を聞きながら",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-62dc8af716",
+   "source": "hatena",
+   "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
+   "url": "https://type.jp/et/feature/32323/",
+   "score": 633,
+   "description": "転職・求人情報サイトのtype エンジニアtype スキル コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 NEW! 2026.12.16 スキル RubyまつもとゆきひろAI 人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRubyのコンパイラを開発するにあたって、自分では1行もコードを書いていない。AIが書いたコードさえ、ほとんど読んでいないという。 しかし、AIに開発を任せた先で、まつもとさんは新たな問題に直面した。1日に520件ものIssueやプルリクエストが寄せられ、人",
+   "hatena_categories": [
+    "プログラミング",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-859ebce411",
+   "source": "hatena",
+   "title": "Code Proof For Everybody",
+   "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+   "score": 9,
+   "description": "AI’s increasing ability to reason about code creates new challenges for the world’s cyber infrastructure, but it also offers new ways to strengthen it. As AI agents get better at finding inputs that exploit vulnerabilities, their ability to find logical proofs is also improving. Such proofs can esta",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-f3baa2e1bc",
+   "source": "hatena",
+   "title": "Meta、コードの形式検証を支援する「code-proof」を公開 ——AIエージェントが証明を組み立て、Leanが検査 | gihyo.jp",
+   "url": "https://gihyo.jp/article/2026/12/meta-code-proof",
+   "score": 29,
+   "description": "Meta⁠⁠、コードの形式検証を支援する「code-proof」を公開 —⁠—AIエージェントが証明を組み立て⁠⁠、Leanが検査 Metaは2026年12月14日、コーディングエージェント向けの形式検証スキル「code-proof」をGitHubで公開した。AIエージェントがプログラムの動作をモデル化し、仕様に反する例を探したり、仕様を満たすことの証明を試みたりする。Claude CodeやCodex、GitHub Copilotなどに導入できる。一部のファイルを除き、Apache License 2.0が適用される[1]。 Code Proof For Everybody - Meta A",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-ee80c8b267",
+   "source": "hatena",
+   "title": "Go Contributions in the LLM Era - The Go Programming Language",
+   "url": "https://go.dev/blog/llm-era",
+   "score": 44,
+   "description": "The Go Blog Go Contributions in the LLM Era The Go team 14 December 2026 Sometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have continued to improve significantly. Today, large language mod",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-6689c1dd91",
+   "source": "hatena",
+   "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+   "score": 304,
+   "description": "プログラミング未経験の税理士が、米AnthropicのAIコーディングツール「Claude Code」を使い、通帳や領収書から仕訳データを作るシステムを約1カ月で自作した。稼働後に待っていたのは、7月だけで変更履歴が81本に上る“保守地獄”だった――。 システムを開発したのは、鈴木税務経営事務所（名古屋市）の鈴木昌道代表。作成したのは毎月の記帳業務を支援するツールだ。通帳や領収書などをまとめて取り込める仕組みで、資料の読み取りは米Googleの生成AI「Gemini」が担う。職員が確認・承認すると、システムが会計ソフト用の仕訳データを出力する。 鈴木氏は2026年5月末ごろから開発に着手し、約",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-816ab918c2",
+   "source": "hatena",
+   "title": "今すぐ Lean を使うのをやめてください - cannorin.net",
+   "url": "https://www.cannorin.net/blog/2026-12-16-lean",
+   "score": 301,
+   "description": "Mathematics is now a subfield of computer science. — Pedro Domingos (@pmddomingos) November 21, 2026 大学時代に ε-δ 論法に挫折し，暗記でなんとか試験を乗り越えて全て忘れ，今に至るまで過ごしていますか？ そんな自分でも，コーディング LLM に Lean で書いてもらえば大丈夫！ ソフトウェアの仕様も，法律の条文も，LLM に Lean を書かせればきちんと形式化されて，世の中の問題は万事解決！ そう思っていませんか？ Lean でこんな凄いことができました！ Claude Code を使っ",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-be337b82ed",
+   "source": "hatena",
+   "title": "Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた | DevelopersIO",
+   "url": "https://dev.classmethod.jp/articles/claude-code-skill-inventory-issue-to-pr/",
+   "score": 35,
+   "description": "1. はじめに こんにちは。リテールアプリ共創部の中村です。 普段は、Issue から PR 作成までを一気通貫で進めてくれるスキル（Skills）を自作し、それを使って開発業務をしています。日々スキルを改善していく中で、自分でも把握しきれていない部分が出てきました。そこで、このタイミングでスキルの中身を整理・棚卸しして、理解を深めようと思います。 本記事は、次の順に進めます。 スキルの構成：ディレクトリ構造と、誰がどの工程を受け持つか 実装とレビューのループ：どこで回し、いつ止めるか 置き場所の基準：決まりの性質ごとに、どこに置くか 置き場所ごとに気をつけたこと：それぞれで工夫したこと スキ",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-5c02be8f23",
+   "source": "hatena",
+   "title": "「中高生 Ruby プログラミングコンテスト 2026」受賞者が決定！ - Qiita Zine",
+   "url": "https://qiita.com/official-columns/event/202612-ruby-procon-2026/",
+   "score": 12,
+   "description": "「中高生 Ruby プログラミングコンテスト 2026」受賞者が決定！ こんにちは！Qiita Zine編集部です。 2026年11月28日（土）に、「中高生Rubyプログラミングコンテスト2026」最終審査発表会が開催されました。数多くの方に最終審査会会場にご来場いただき、リアル開催ならではの和やかな空気の中、熱のこもった審査が行われ、最優秀賞、優秀賞、審査員特別賞等の各賞が決定しました。 応募総数100件の中から最終審査に残ったのは、ゲーム部門4作品、アプリ部門6作品、今年度から新設のクリエイティブコーディング部門2作品の計12作品。当日は、発表者のプレゼンテーションと質疑応答などをもとに",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-cbb5056ba0",
+   "source": "hatena",
+   "title": "PC用のXBOXアプリがRustで書き直されて爆速化、2秒以内に起動できてメモリ使用量も70％削減",
+   "url": "https://gigazine.net/news/20261215-xbox-pc-app/",
+   "score": 13,
+   "description": "Microsoftが「XBOX PC アプリ」の改善を進めており、開発版では起動の高速化やメモリ使用量の大幅な削減が達成されています。 XBOX LABS | XBOX PC app https://labs.xbox.com/xbox-pc-app/ Two weeks after making the XBOX PC app 60% faster, a small team rewrote it in Rust. It now boots in under two seconds and uses 70% less memory. We’re still testing it, but y",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-853e270513",
+   "source": "hatena",
+   "title": "プログラミング言語の形式的意味論 集中講義",
+   "url": "https://jij-inc.github.io/study-proglang-202611/",
+   "score": 105,
+   "description": "プログラミング言語の形式的意味論 集中講義 Winskel『プログラミング言語の形式的意味論入門』＋ TaPL（8〜9.3章） JIJ の社内勉強会（2026年11月、2日間）で使ったスライドです。ページの下に挙げた 2 冊を教科書として、石井と Kory で分担して講義しました。 1日目 範囲内容担当スライド",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-527c0e6dea",
+   "source": "hatena",
+   "title": "プログラミングを勉強してみて思ったこと",
+   "url": "https://anond.hatelabo.jp/20261215101609",
+   "score": 35,
+   "description": "ごく簡単なコードを書いたらそれが画面上に反映される ↑楽しい ググりながらかなり頑張って多少複雑なものを書いてうまく動く ↑まだ楽しい 中身は理解しきれないもののフレームワークやライブラリを導入して便利な機能を活用し、作りたい車輪を再発明 ↑まあ……充実感はあるか Docker、Github、vite、AWS... ↑なんかさ、これ全部やんないとだめか？ 裏でゴチャゴチャ動きやがって面倒くせえ Codex、Claude Code、 ↑ググることもなくなった。もうこいつらにやらせとけよ パラレルマルチエージェントスペックドリブンディベロップメント ↑久しぶりに楽しい！誰でも思い描くものが容易に実",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-e5a3fc725a",
+   "source": "hatena",
+   "title": "GitHub - facebookresearch/code-proof: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C",
+   "url": "https://github.com/facebookresearch/code-proof",
+   "score": 18,
+   "description": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-3c2f00d581",
+   "source": "hatena",
+   "title": "GitHub - rokartur/rscode: Visual Studio Code, rebuilt in Rust",
+   "url": "https://github.com/rokartur/rscode",
+   "score": 24,
+   "description": "The ledger tracks 442 parts and 236 milestone tasks. A part matches VS Code 1:1 when upstream tests or a named check against VS Code pass. The count excludes 156 parts left out by design. 28 parts with open gaps · Area and milestone details Each part counts once, even when several issues describe it",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-71a57134cc",
+   "source": "hatena",
+   "title": "Macのクリップボード管理アプリ - コピー履歴を瞬時に検索",
+   "url": "https://paco.tools/ja",
+   "score": 289,
+   "description": "ダウンロードPacoはmacOSでのみ利用できますダウンロードリンクをコピーコピーしましたmacOS 26〜 · Apple silicon",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-a6f764fd0f",
+   "source": "hatena",
+   "title": "Orca使ってないやつおるか？",
+   "url": "https://zenn.dev/kra8/articles/777dd3cd435e89",
+   "score": 271,
+   "description": "Orca使ってないやつおるか？ こんにちは！ 今回は、AI Agentのための開発環境であるOrcaについて書きます。 Orcaは、Claude CodeやCodex、Grokなど、さまざまなAI Agentを一元管理できるOSSのADE（Agent Development Environment）です。 一般的な機能紹介はすでに世の中にたくさんあるので、今回は個人的に「これは便利！」と感じた機能と、あえてOrcaが向いていない人について書きたいと思います。 Orcaのここが便利！ Git Worktreeによる並列開発 複数のAgentに並行してタスクを任せる際、Git Worktreeによ",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-054e347a21",
+   "source": "hatena",
+   "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+   "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+   "score": 20,
+   "description": "push のたびにテスト以外のワークフローもいくつか起動していたので、1,586 回より多くなっています。 TimeTree では AI を使った機能の開発がいくつも進んでおり、自分は現在エージェントを開発しています。ADK（Agent Development Kit）を中心とした Google Cloud のサービスを使い、応答のうち答えが決まっているものは決定論的なテストで確かめ、LLM の出力の質は LLM as a judge（LLM に採点させる方法）で評価しています。 PR の CI ではこうした LLM を呼ぶテストも流しています。1 回の実行で Gemini を 104 回呼ん",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-c8a8661ca2",
+   "source": "hatena",
+   "title": "GPT-6.3 Astra の Persistent Mode 入門｜npaka",
+   "url": "https://note.com/npaka/n/n215f611ff451",
+   "score": 6,
+   "description": "「GPT-6.3 Astra」で導入された「Persistent Mode」の使い方についてまとめました。 1. Persistent Mode の概要「Persistent Mode」（持続モード）は、2026年12月11日にOpenAIが「GPT-6.3 Astra」とともに発表した、AIが長時間にわたって自律的に作業を継続するためのモードです。 推論エフォートを「max」に設定した場合に通常かける時間を超えて、数時間、場合によっては1日以上にわたって、1つのタスクに取り組むことができます。 AI自身が作業結果を評価し、当初の前提やアプローチを見直しながら、試行錯誤を繰り返すことができます",
+   "hatena_categories": [
+    "プログラミング"
+   ]
+  },
+  {
+   "id": "hatena-a74d1f53da",
+   "source": "hatena",
+   "title": "AI導入で新たな業務が発生して忙しいのだが。 - Everything you've ever Dreamed",
+   "url": "https://delete-all.hatenablog.com/entry/2026/12/18/214500",
+   "score": 27,
+   "description": "僕は給食会社の営業部長、給食事業と食品事業と飲食店コンサル事業の新規開発営業が主な仕事だ。世の中にはAIによって仕事が奪われると戦々恐々としている人がいる。僕は営業ノルマから解放される！やったー！次はシニア向けのホストでもやろうかしらーと嬉々としていたけれども、いっこうに仕事が減らない。否、増えている。今月は近年過去最高クラスの面談数だ。定年にむけて仕事量を緩やかに減らしていきたいのに何が起きたのか。僕の知らぬところで未来からAIを抹殺するための女戦士が送り込まれてきて改変が行われたのか。そういえば時を同じくしてNVIDIAが半導体大手から海綿体大手になったな…などとアホなことを考えながら嘆い",
+   "hatena_categories": [
+    "プログラミング",
+    "AI・機械学習",
+    "はてなブログ（テクノロジー）",
+    "はてなブログ（テクノロジー）",
+    "セキュリティ技術",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-a9f0ca5fd1",
+   "source": "hatena",
+   "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+   "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+   "score": 35,
+   "description": "はじめに こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並列」な状況に対して、少しでも負荷を下げて耐えるために自分がやっていることをまとめました。 情報は直接読まず、AIをプロキシにする まずベースにあるのは、生成され",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-419dbe5041",
+   "source": "hatena",
+   "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+   "score": 30,
+   "description": "年末年始こそ「振り返り」 目前の課題解決、緊急の障害対応など、IT部門の日常は非常に多忙。そうした中で、「中長期的な視点を持とう」「攻めと守りを両立せよ」「ビジネスに貢献せよ」「漏えいしていないのか」などと言われても、なかなか難しいものです。それならば、せめて年末年始の間だけでも今年の振り返りをしてみてはいかがでしょうか。ここでは、この冬にもう一度読みたい「ヒットニュース」をピックアップ。働いている人もそうでない人も、温かい飲み物片手に追えていなかった情報を見返してみてはいかがでしょうか。 初出：2026年07月23日 文中の記述は掲載当時のママ Google Cloudは2026年6月12日",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-dce8e13d0b",
+   "source": "hatena",
+   "title": "【速報】米アンソロピック、AIで数万の生物学仮説",
+   "url": "https://www.47news.jp/15396329.html",
+   "score": 27,
+   "description": "【ワシントン共同】米アンソロピックは17日、AIを使って既存のゲノムデータなどを分析し、数万もの生物学上の仮説を導いたと発表した。このうち有望な数百の仮説には、最大1億ドルを助成し、研究者に検証を依頼する。",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-74ddef1b29",
+   "source": "hatena",
+   "title": "「2030年、学術ジャーナルはどうなっているのか？」",
+   "url": "https://www.sunmedia-community.com/post/academic-journals-2030",
+   "score": 26,
+   "description": "米国Society for Scholarly Publishing（SSP）New Directions in Scholarly Publishing “What is a Journal in 2030？” より 文責：株式会社サンメディア 山下 幸侍 先日2026年9月15日、米国Society for Scholarly Publishing（SSP）がMITで開催した「2026 New Directions in Scholarly Publishing」にオンライン参加しました。 AI、研究公正、編集・査読、そして学術出版の将来について、世界の学術出版・研究情報に携わる専門家が議",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-f84ce545d8",
+   "source": "hatena",
+   "title": "事務職437万人余剰、AI人材339万人不足　人手不足より深刻な人材ミスマッチ",
+   "url": "https://business.nikkei.com/atcl/gen/19/00800/120700057/",
+   "score": 6,
+   "description": "人工知能（AI）の普及と人口減少が進む日本では、人手不足よりも人材のミスマッチが深刻な課題となる。経済産業省の推計では、2040年に事務職が437万人余る一方で、AIやロボットの利活用を担う人材は339万人不足する見通しだ。人材は石油のようには備蓄できず、新たな世代の成長を待つ時間もない。国家が環境変化に適応するためには、働く大人のリスキリング（学び直し）やリカレント教育を通じて人材の流れを円滑にする必要がある。情報や資金、技術よりもはるかに遅い「人材の流れ」こそ、AI時代の国家競争力を左右する鍵になる。",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-bda2eb7375",
+   "source": "hatena",
+   "title": "デザインハーネスの設計パターン｜こぎそ",
+   "url": "https://note.com/kgsi/n/n39ef074ef515",
+   "score": 38,
+   "description": "「デザインハーネスの概念はわかったけど、具体的にどうすればいいか？」 デザインハーネスという定義自体は広がってきたものの、実際の設計パターンの解説はまだ十分とは言えず、最近よくこの質問を受けます。デザインハーネスは、AIの出力品質を保つために「制約する・コンテキストを渡す・検証する・フィードバックする」の4層で組む仕組みを指します。 ただ、DESIGN.mdに方針を書く話も、Lintで機械的に止める話も、自動レビューを回す話も、同じ言葉でひとくくりに語られがちです。「何を制約の基準に置くか」と「どう検証して育てるか」を分けて整理するようにしないと、自分の現場でどこから手をつけるか判断しにくいと",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-499eb7fd3d",
+   "source": "hatena",
+   "title": "AI時代でも学び続ける｜すてぃお",
+   "url": "https://note.com/suthio/n/n0d5f1fd7ea09",
+   "score": 130,
+   "description": "僕はAI時代でも、学んでいくこと、知識をつけていくことを非常に大事だと考えています。 最近、「AIがあるから、もう知識や暗記はいらない」という話を見かけることがあります。 僕は、これは間違いだと思っています。 むしろAIを使う時代だからこそ、自分の頭に知識を入れておく必要があるのではないでしょうか。 知識が土台にあって、その上に思考力がある僕は、知識があるからこそ、さまざまなことに思考を巡らせることができると思っています。 知らない単語がいくつも飛び交っている話を聞くと、そもそも内容がよくわからなくて、考えること自体が難しくなります。 逆に、知っている話の中に知らない単語が1つ混ざっているくら",
+   "hatena_categories": [
+    "AI・機械学習",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-fbc3ef2e3e",
+   "source": "hatena",
+   "title": "「SwitchBot ハブ4」をハブ3ユーザーが試して分かったこと　AI音声「Kata」は“割と使える”が、設定のハードルは高い",
+   "url": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news086.html",
+   "score": 17,
+   "description": "SWITCHBOTが11月に発売した「SwitchBot ハブ4」は、同社の卓上型スマートリモコンシリーズの新モデルだ。価格は1万9980円で、直販サイトや各種ECサイト、家電量販店などで購入できる。 2025年5月に登場した「SwitchBot ハブ3」は、大きなジョグダイヤルと温湿度表示用の液晶を備え、アプリからカスタマイズすることで、さまざまな機能を割り当てられた。筆者はそのハブ3をずっと使ってきたが、約1年半ぶりの新モデルとなるハブ4は、どこが変わったのか。実際に使ってみた感想を交えて紹介しよう。 ハブ4とハブ3の主な違い まずは、ハブ4とハブ3の主な違いを整理しておこう。 最も大きな",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-0b40d9b627",
+   "source": "hatena",
+   "title": "ローカルLLMのコーディングエージェントを試してみた",
+   "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+   "score": 13,
+   "description": "この記事は、私用のMacを使って個人的に行った検証をもとにしています。業務で私用のMacを使うことはありません。 記事中の検証結果や考察は個人の見解であり、所属する会社を代表するものではありません。 はじめに 先日、私用のMacBook Proを買い替えました。 M1世代から買い替えを我慢して待っていたOLEDモデルが出たので、ローカルLLMも試せるようメモリを多めにして購入しました。 この記事では、ローカルLLMを使ったコーディングエージェントがどこまで実用的に使えるのか、普段自分が使っているクラウドのエージェントと比べてみた結果を紹介します。 なお、結果は要件定義の内容や課題、マシンの構成",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-53ed370f8f",
+   "source": "hatena",
+   "title": "xkcd ♯3338「ネットの友だち」日本語版（注釈付き）",
+   "url": "https://kdmsnr.com/2026/12/18/index",
+   "score": 21,
+   "description": "2026-12-18 xkcd ♯3338「ネットの友だち」日本語版（注釈付き） Randall Munroeのxkcd #3338「Internet Friends」をChatGPTに日本語に訳してもらった。ライセンスはCC BY-NC 2.5。 「もうすぐ電話使うからね」。当時は家の電話回線でネットにつないでいたので、ネットを使っているあいだは電話が使えなかった。 画面のロゴはAOL（America Online）。「ピーガガガガ」はモデムの接続音。 A/S/LはAge（年齢）、Sex（性別）、Location（住んでいるところ）の略。当時の英語圏のチャットでおなじみの質問。 「ケムトレイ",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-95ac1f6486",
+   "source": "hatena",
+   "title": "算術テンソル幾何学／AIが切り拓いた数学の新天地｜柴崎（銀河企画；ゲーム開発＋出版社）",
+   "url": "https://note.com/sbskgng/n/ne58067c9181f",
+   "score": 72,
+   "description": "素数の謎を解くのに必要な電線の長さ 正三角形の３つの頂点に、それぞれコンピュータが置かれているとします。この３台のコンピュータで同じ情報を共有するためには、どれだけの長さの通信回線が必要でしょうか。 正三角形の一辺の長さを1とします。二辺を使って３台を接続すれば、回線の総延長は2になります。真ん中に中継点を設けて、そこから３つの頂点に回線を延ばせば、総延長は3の平方根、すなわち約1.732になります。 それでは、情報の表現方法そのものを工夫すれば、もっと少ない通信資源で目的を達成できるでしょうか。いかにも情報通信工学の試験に出てきそうな問題です。 ところが、この問題とよく似た数学的な考察が、あ",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-cdd5a54bba",
+   "source": "hatena",
+   "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+   "score": 54,
+   "description": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2",
+   "hatena_categories": [
+    "AI・機械学習",
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-4d83d27c7d",
+   "source": "hatena",
+   "title": "Claudeのお供にCursorを使ってた人の、Grok Buildへの向き合い方 / 開発者向けブログ・イベント | GMO Developers",
+   "url": "https://developers.gmo.jp/technology/89315/",
+   "score": 9,
+   "description": "この記事はGMOインターネットグループ Advent Calendar 2026 18日目の記事です。 GMOインターネットグループ株式会社の真次です。 普段はヒューマノイド（人型ロボット）のAIに関する研究開発に従事しており、その開発の様子はこちらのGMO AIRブログにてご覧いただけますので是非。 今日はその開発にて兼ねてより利用していたCursor、もといGrok Buildに関するお話です。 色んなモデルを組み合わせて使うことが珍しくなくなってきた今日、この子をどのように使っていくのが良さそうか、自分なりの暫定解を紹介します。 CursorがGrok Buildになった 11月30日、",
+   "hatena_categories": [
+    "AI・機械学習",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-ae0207c360",
+   "source": "hatena",
+   "title": "ラクスベトナムと進めるグローバル開発 ― AIで顧客視点とスピードの両立を目指す開発プロセス改善 - RAKUS Developers Blog | ラクス エンジニアブログ",
+   "url": "https://tech-blog.rakus.co.jp/entry/20261218/vietnam",
+   "score": 14,
+   "description": "■ 目次 はじめに グローバル開発の課題 Runbookの設計 実践から得られた気づき ラクスベトナムへの展開 おわりに はじめに 着手から3営業日目、最初の機能単位が見積もりどおりローカルで動きました。この機能単位の受け入れ条件作成から実装、AIによるレビューまでのAI作業時間は約7時間。一方、分割後のバックエンドの機能PR15件は、作成からマージまで中央値21日を要しました。変更行数500行以上の通常の作業PRでは約2日です。仕様の難しい案件でも、バックエンドの工数は過去の同規模案件を大きく下回り、一人で案件を担って並行開発を増やすという狙いには手応えを得ました。一方で、一人で抱える課題が",
+   "hatena_categories": [
+    "AI・機械学習",
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-b08e091ab7",
+   "source": "hatena",
+   "title": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+   "score": 14,
+   "description": "国内大手が出資するAI企業Noetraは12月18日、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。非商用・国内限定で無償提供する。 「Noetra-110B」と「Noetra-226B-A20B」という2種類のLLMを開発した。Noetra-110Bは、1100億パラメーターのモデル。日本の文化や知識に関する理解、日本語の指示に従う性能、安全性などに強みを持つという。 Noetra-226B-A20Bは、2260億パラメーターのモデル。入力内容に応じてモデルの一部だけを動かし、処理効率を高める仕組み「M",
+   "hatena_categories": [
+    "AI・機械学習"
+   ]
+  },
+  {
+   "id": "hatena-458507a4b7",
+   "source": "hatena",
+   "title": "Mac Studio（96GBメモリ）で5つのローカルLLMを検証 / 開発者向けブログ・イベント | GMO Developers",
+   "url": "https://developers.gmo.jp/technology/88859/",
+   "score": 7,
+   "description": "サイズはディスク上のファイルの大きさで、10進数のGBで書いています。パラメータ数に括弧が付いた3つはMoE（Mixture of Experts）構成のモデルで、括弧内は1トークンの生成で実際に計算に使うパラメータ数です。100Bを超える3つは、96GBのMacではメモリの上限に近い大きさです。画像の入力にはgpt-oss-120b以外の4つが対応しています。 GPUが使えるメモリの上限 Apple SiliconのMacではCPUとGPUが同じメモリを共有しますが、すべてをGPUに使えるわけではありません。macOSがGPUに割り当てるメモリの目安を決めていて、これがGPUの使えるメモリの",
+   "hatena_categories": [
+    "AI・機械学習",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-dec6af2887",
+   "source": "hatena",
+   "title": "開発メンバーから、プロジェクトオーナーへ ―― 新卒2年目エンジニアが「タスクの完了」から「KPI」に責任を持つまで - Speee DEVELOPER BLOG",
+   "url": "https://tech.speee.jp/entry/from-member-to-owner",
+   "score": 36,
+   "description": "※この記事は、2026 Speee Advent Calendar 18日目の記事です。昨日の記事はこちら 目次 はじめに 開発メンバーから、プロジェクトオーナーへ どんなプロジェクトだったか 先輩のエンジニアとの役割分担 4月から、私が責任者になった タスクはすべて完了したのに、成果が出ていなかった 進め方は開発メンバーのころのままだった 返信案は生成できていたのに、ほとんど使われていなかった なぜ成果が出なかったのか 直接の原因：返信案が、そのまま送信できる内容になっていなかった 根本の原因：自動返信率を上げる道筋を理解していなかった 自動返信率を分解し、採用まで含めた打ち手を考えた 自動",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-0c61c61887",
+   "source": "hatena",
+   "title": "AIで大きく変わった開発プロセスを1年分振り返り、AIが力を発揮できる環境の整え方を考えてみる - ぐるなびをちょっと良くするエンジニアブログ",
+   "url": "https://developers.gnavi.co.jp/entry/ai-dev-process-retrospective-2026",
+   "score": 44,
+   "description": "こんにちは。Restaurant Platform Devグループの高岡です。 昨年のこの時期はウエディング検索システムのリニューアルプロジェクトに取り組んでいました。あれから1年、現在は同システムの運用を続けつつ、社内向けの店舗運用業務を効率化するシステムの開発をメインに担当しています。 この1年間で、私自身の開発スタイルやチームの進め方は大きく変わりました。 本記事では去年と今年で開発がどう変わったのかを振り返ります。そのうえで変化を支えるためにチームで重ねてきた工夫と、AIが力を発揮できる環境を整えるうえで見えてきた課題をまとめます。 先に結論を書くと、1年やってみて一番効果があったのは",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-d813621351",
+   "source": "hatena",
+   "title": "Kibana 9.6のCustom Panelを試す！AIに指示を出して売上実績と目標を可視化 - Taste of Tech Topics",
+   "url": "https://acro-engineer.hatenablog.com/entry/2026/12/18/120000",
+   "score": 10,
+   "description": "こんにちは、ノムラです。 この記事は、Elastic Stack (Elasticsearch) Advent Calendar 2026の18日目の記事です。 今回は、Kibana 9.6で新しく追加されたCustom Panelを使い、AIとの対話で、以前作成したECサイトの売上ダッシュボードをよりリッチなものにしてみます。 はじめに 1. Kibana 9.6のCustom Panelとは 2. 検証環境と利用データ 3. Agent BuilderでCustom Panelを作成する 4. 完成したダッシュボードを確認する 5. 補足：ES|QLで実績と目標を結び付ける まとめ はじめ",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-6e5a48a207",
+   "source": "hatena",
+   "title": "金曜17時の「ちょっといいですか？」から考える、「いつかやる」がない組織 ― EMがAIで現場に戻ってみた話 - Tabelog Tech Blog",
+   "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261218",
+   "score": 17,
+   "description": "この記事は 食べログアドベントカレンダー2026 の18日目の記事です🎅🎄 はじめに こんにちは。食べログカンパニー 開発本部 飲食店プロダクト開発部の羽澤です。 1日目の記事にもありましたが、ここ2年間は世の中がものすごい勢いで変わっていますね。私の仕事もそれに伴って変化しているのを感じています。 2025年度まで、私はエンジニアリングマネージャー（以下、EM）として、主に以下のような業務を行っていました。 メンバーマネジメント、1on1 開発案件の進捗管理 事業部門との調整 上流工程におけるシステム構成の検討 企画担当者や他部署からの相談対応 その他、人事評価など 技術的な検討や意思決定に",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-ce59355c48",
+   "source": "hatena",
+   "title": "エンジニアが企画に越境するための第一歩 ― 「作れる」の先にある「作る必要があるか」 - Findy Tech Blog",
+   "url": "https://tech.findy.co.jp/entry/2026/12/18/070000",
+   "score": 13,
+   "description": "こんにちは。ファインディ株式会社でモバイルエンジニアをしている加藤です。 技術カンファレンス向けのモバイルアプリ「Findy Events」を、React Nativeで開発しています。iOSはApp Store、AndroidはGoogle Playで公開しています。 私が主に担ってきたのは、企画が決まったあとの、要件定義以降のフェーズです。PO・PdMが立てた企画には、エンジニアの立場からレビューで関わってきました。技術的な観点に加えて、リソースやスケジュールとの兼ね合いも踏まえながら、「本当に作る必要があるか」「一度に取り組む範囲が大きすぎないか」を確かめていくレビューです。シニアエンジ",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）",
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-cda73f1a3c",
+   "source": "hatena",
+   "title": "12月に修正されたPHPの脆弱性についてまとめてみた - piyolog",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
+   "score": 43,
+   "description": "2026年12月17日、PHPを開発するThe PHP Groupは5系統のセキュリティリリース(PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37)を公開し、複数の脆弱性を修正しました。ここでは関連する情報をまとめます。 どんな脆弱性が修正されたの? The PHP Groupは12月16日、17日14時から14時30分(協定世界時、日本時間23時から23時30分)に定例のセキュリティリリースを行うと予告。サポート中の全版に影響する脆弱性を修正するとし、最高の深刻度の CRITICAL は「既定ではない設定または一般的ではないセットアップ」が条件と説明していた*1 (",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-697694d8c2",
+   "source": "hatena",
+   "title": "コードレビューSkillsを作った話 - freee Developers Hub",
+   "url": "https://developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day17",
+   "score": 61,
+   "description": "こんにちは。freee申告のQAを担当しているninoです。 freee QA Advent Calendar 2026 17日目です。 この記事ではエンジニアが実装したコードをレビューするSkillsについてお話しします。 税務申告とfreee申告 私がQAを担当している「freee申告」は、法人税や消費税、所得税などの税務申告書類の作成から電子申告（e-Tax / eLTAX）までをクラウド上で完結できるプロダクトです。 freee会計のデータとシームレスに連携することで、複雑な税務業務の大幅な効率化を実現しています。 しかし、この「税務申告」というドメインは、QAエンジニアにとって非常に",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-4231ec1786",
+   "source": "hatena",
+   "title": "Oracle Database の脆弱性 CVE-2026-127507(Oracle24Shell)についてまとめてみた - piyolog",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015702",
+   "score": 9,
+   "description": "2026年12月15日、Oracle は Critical Security Patch Update(CSPU)で Oracle Database の XML Database に存在する脆弱性 CVE-2026-127507(通称 Oracle24Shell)を修正し、脆弱性情報を公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? Oracle Database Server の XML Database(XDB)に、認証なしでネットワーク経由で攻撃できる脆弱性が確認された。CVSS 3.1 の基本値は Oracle、ZDI とも9.8。Oracle は報告者と",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-06e7f49869",
+   "source": "hatena",
+   "title": "朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた - kickflow Tech Blog",
+   "url": "https://tech.kickflow.co.jp/entry/2026/12/17/150256",
+   "score": 99,
+   "description": "こんにちは。kickflow でエンジニアをしている川島です。 先日、「Devin Bot に毎朝のパフォーマンス改善を任せてみた」という記事が公開されました。 社内では Devin Bot を使った取り組みが複数始まっており、Devin の機運が高まっています。 今回は、それより以前から私がコツコツ取り組んでいた Claude Code を使った自律的なコードベースの改善と、仕組み自体の改善ループを回し続けてみた事例を紹介してみたいと思います。 12月8日の朝、Claude Code が1週間前に見送った修正を PR にしていました。 ある API で使わないデータの先読みをやめる修正です。",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-f0a80a2c65",
+   "source": "hatena",
+   "title": "全社セキュリティ組織の設計と配置について - ANDPAD Tech Blog",
+   "url": "https://tech.andpad.co.jp/entry/2026/12/17/100000",
+   "score": 120,
+   "description": "はじめに 本記事におけるセキュリティの3領域 3ラインモデルで見たセキュリティ組織 なぜ3ラインモデルで考えるのか セキュリティの3領域と3ラインの対応 ガイドラインはなぜ組織配置を指定しないのか 支援とモニタリング セキュリティ組織の類型と比較 セキュリティ組織類型の選び方 さいごに We are hiring! はじめに こちらは ANDPAD Advent Calendar 2026 の17日目の記事です。 セキュリティグループの川村です。2026年11月に情報セキュリティ推進室という新しい組織を管理部門側に立ち上げ、全社的なセキュリティ課題にも取り組んでいます。 この全社的なセキュリテ",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-1b7a687217",
+   "source": "hatena",
+   "title": "MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた - piyolog",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015201",
+   "score": 16,
+   "description": "2026年12月12日、セキュリティ研究者が MediaTek の Wi-Fi ドライバー mt_wifi の認証回避など複数の脆弱性を、事前の調整なしに技術解説と PoC とともに公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? 研究者は MediaTek のクローズドソースの Wi-Fi ドライバー mt_wifi に、パスワードを知らない端末が WPA2 と WPA3 のネットワークへ接続できる認証回避があるとして公開した。通称の SAEnguine は研究者の技術解説の題名。8項目の問題に加え、エミュレーション上のファジングとバイナリ読解で見つけた47件(",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-a68159d24e",
+   "source": "hatena",
+   "title": "AIでセキュリティチームのお仕事を加速させる - 10X Product Blog",
+   "url": "https://product.10x.co.jp/entry/2026/12/16/223450",
+   "score": 7,
+   "description": "はじめに こんにちは、こんばんは、セキュリティチームの@sota1235です。 この記事は、10Xアドベントカレンダー 2026の16日目の記事です。 今年の10Xアドベントカレンダーの共通テーマは「☃️この季節に恋しくなる、スーパーで買える私のイチオシ」です。 私のイチオシは「スープDELIまるごと1個分完熟トマトのスープパスタ」です！忙しい朝にさっと食べられるしポカポカするので重宝してます。 さて、今回はセキュリティチームの一員として働く中で防御面においてAIをどう活用するとよいのかについて考えていることと実践していることを書こうと思います。 2026/12/16時点で考えてることですし、",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-1195deea34",
+   "source": "hatena",
+   "title": "Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
+   "url": "https://blog.flatt.tech/entry/redis_cicd_attacked",
+   "score": 54,
+   "description": "2026 年 12 月 14 日（UTC）、Redis の開発者 2 人の GitHub アカウントが何者かに悪用され、同社の CI/CD（GitHub Actions）に対する攻撃が発生しました。 12 月 16 日には Redis 社からも公式のインシデント報告が公開され、社内リポジトリにおいても悪性ワークフローの実行が確認され、一部のクレデンシャルが露出したと報告されています。 現時点で Redis パッケージやコンテナイメージの改ざんは確認されていません。しかし同社報告の中でも、一部調査は未完とされており（2026年12月17日 03:00現在）、今後のビルドや公開への影響に備える必要",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-1280b2cf46",
+   "source": "hatena",
+   "title": "Amazon Bedrock AgentCoreを活用したAI駆動ビジネス営業 - NTT WEST Engineers' Blog",
+   "url": "https://engineers.ntt-west.co.jp/entry/2026/12/16/093000",
+   "score": 21,
+   "description": "この記事はNTTWEST Engineer's Blogアドベントカレンダー2026、16日目の記事です。 はじめに NTT西日本の吉田です。 本記事では、「AI駆動ビジネス営業」のユースケースとして、顧客からのメール対応を題材に、生成AIに任せきりにせず「人が承認する」ことを前提にした構成をどう設計し、Amazon Bedrock AgentCoreを中心にどう組み立てたかをご紹介します。 顧客メールの受信から、対応管理表への起票、回答案の作成、Teamsでの承認、返信までを一連の流れとして構築し、動作確認まで行いました。 本記事は2026年11月時点の情報に基づきます。 なお、検証は架空の",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-af1ada6124",
+   "source": "hatena",
+   "title": "【TAC】ARTEXでPaloaltoのCVEの再現検証をしてみた - APC 技術ブログ",
+   "url": "https://techblog.ap-com.co.jp/entry/2026/12/16/214832",
+   "score": 23,
+   "description": "こんにちは。エーピーコミュニケーションズ iTOC事業部 TACチームの宮内です。 今回はAIペネトレーションテストツール\"ARTEX\"による、Paloalto ファイアウォールのCVE検証をおこないました。 背景 ARTEXとは Paloalto 利用したCVE 検証 目標 環境構成図 実施したこと ARTEXの実行中のようす 結果 ARTEXからの回答 作成された管理者ユーザ 掛かった時間 掛かったお金 感想 本記事に関して 本記事の検証は内部に閉じた検証環境で、自社管理の検証機に対して行っています。 詳細な攻撃手順・検証コードは記載していません。 許可のない第三者の機器・システムに対する",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-ff0436e1f0",
+   "source": "hatena",
+   "title": "生成AIの問題点についてまとめておく - 達而録",
+   "url": "https://chutetsu.hateblo.jp/entry/2026/12/15/120000",
+   "score": 22,
+   "description": "「生成AIの問題」というのはよく聞きますが、自分の中で今一つ整理しきれていませんでした。自分なりに調べて、あらためて整理しておきます。 《目次》 環境負荷が高い ①電力消費 ②水資源の消費 ③考えられる対策 ハルシネーションが起こる 訴訟・トラブルの事例 人間が疎外される 現時点での自分の考え 環境負荷が高い この章は、学術誌に掲載されている次の記事からまとめていきます。→宮田潤・野口直美「プラネタリーヘルスの観点からみた生成AIの環境負荷：ナラティブレビュー」（『日本衛生学雑誌』81、2026） ①電力消費 生成AIの利用は多くの電力を消費します。生成AIの1回の応答では、単純な分類作業で0",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-bf2ba08030",
+   "source": "hatena",
+   "title": "台湾における日本人盗撮犯の逮捕事件に関して、報道風AI画像が作成された影響で日本側に台湾の報道について勘違いが発生していたようで - 電脳塵芥",
+   "url": "https://nou-yunyun.hatenablog.com/entry/2026/12/16/140000",
+   "score": 20,
+   "description": "台湾で日本人による盗撮事件が発生しており、犯人確保の一幕の動画が撮影されてそれが公開されていたので台湾及び日本で話題になっていたのだけれど、どうにも一部で誤解が広まっていたようなので書いておく。犯人が確保された動画に関しては容疑者の顔まで映っていたのだが、その後に容疑者の顔をテレビの報道風に紹介したAI画像が流布され、台湾で「実際に報道されたニュース画像」かのような感想が拡散していた。 https://x.com/20220724m/status/2132501562094452866 https://x.com/ftheminion2023/status/213249536520316540",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-15a40e3515",
+   "source": "hatena",
+   "title": "職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ",
+   "url": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
+   "score": 85,
+   "description": "こんにちは、ぐるなびの江口です。 生成AIの業務利用を推進していく中で感じたのは、エンジニアの戦う場所が、コードの中から「組織の間」へと移りつつあるということです。 生成AIの登場で、技術的な疑問の多くはAIに聞けば解決するようになりました。技術ブログを書いても、読み手から「それはAIに聞けばわかる」と思われてしまう。マネジメントの話も、すでに語られ尽くしているか、AIに相談すれば一般論が返ってくる。正直に言えば、私自身そう感じる場面が増えています。 では、これからのエンジニアは何で価値を出すのか。この記事では、生成AIによって職種の境界が溶けていく中で、エンジニアがどこに軸を置いて戦うべきか",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-1637b4a227",
+   "source": "hatena",
+   "title": "ジョーシスへの不正アクセスとコロプラへの波及についてまとめてみた - piyolog",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+   "score": 12,
+   "description": "2026年12月4日、ジョーシスは「Josys」への第三者による不正アクセスで利用企業が登録した外部アプリケーション連携用のアクセスキーが窃取された可能性があると公表し、12月15日にはコロプラが、この不正アクセスで窃取された認証情報が自社の一部の業務用端末で用いられたと公表しました。ここでは関連する情報をまとめます。 連携用アクセスキーが窃取された可能性 「Josys」はジョーシスが提供するアイデンティティセキュリティ基盤。 ジョーシスは12月4日、「Josys」の一部に第三者による不正アクセスがあり、利用企業が登録していた外部アプリケーション連携用のアクセスキーが窃取された可能性があると公",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-4b0027c270",
+   "source": "hatena",
+   "title": "「正しく作る」から「速く届ける」へ ─ アウトプットが増えたあとのリードタイム改善と、チームごとのAI活用｜AI Engineering Summit Tokyo 2026 Winter 登壇レポート - Findy Tech Blog",
+   "url": "https://tech.findy.co.jp/entry/2026/12/16/070000",
+   "score": 17,
+   "description": "こんにちは。ファインディ株式会社でプリンシパルエンジニアをしている戸田です。普段は開発組織のAI推進を専任で担当しています。 AIエージェントを開発フローに組み込み、Pull requestの数が増えてきた組織も多いと思います。ファインディでも、1人あたりのPull request作成数は前年比で2倍を超えました。 一方で、作る量が増えると、今度は別のところに課題が出てきます。作ったものがマージされるまでに時間がかかる。AIが書いたIssueやPull requestの本文が長くて読み切れない。全社の数値は伸びているのに、チームによっては何も変わっていない。 どれも、アウトプットが増えたからこ",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-dfe5e516b4",
+   "source": "hatena",
+   "title": "AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた - piyolog",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232507",
+   "score": 22,
+   "description": "2026年12月12日、AIで探索したとする脆弱性をPoCつきで週ごとに公開してきたグループ「0day Rubbish」は脆弱性探索のAIエージェント基盤「Plumb」をGitHubで公開しました。ここでは関連する情報をまとめます。 0day Rubbishとは何か GitHubのアカウント「Exploit-Garbage」で活動するグループ。2026年7月1日に公開用のリポジトリを作成し、最初のadvisoryとしてCisco Unified Communications Manager(CUCM)の認証前RCEチェーンを掲載。 以降は毎週月曜か火曜にバッチとして、根本原因の分析とPoCを付",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-0c5a86220a",
+   "source": "hatena",
+   "title": "阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！ - Tabelog Tech Blog",
+   "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+   "score": 97,
+   "description": "はじめに この記事は 食べログアドベントカレンダー2026 の16日目の記事です🎄 こんにちは。食べログカンパニー 開発本部 技術部 マイクロサービスチームの栗山 a.k.a. @weakboson です。 呪術廻戦には、初対面の相手との思い出が突然よみがえる「存在しない記憶」という有名な場面があります。これを AI で起こしたい、というのが本記事の話です。初めて頼んだ作業なのに、誰かが前に詰まって見つけた回避策を自分の AI が知っていて、「知らないはずなのに、なぜか対応できるぞ！？」となる。AI にとって、存在しない記憶はありがたいものです。 そこで、AI の記憶を組織で共有するリモート ",
+   "hatena_categories": [
+    "はてなブログ（テクノロジー）"
+   ]
+  },
+  {
+   "id": "hatena-fc2749e77e",
+   "source": "hatena",
+   "title": "エムスリー 個人情報が漏えい 最大1億円規模の被害も確認 | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93980",
+   "score": 37,
+   "description": "医療関連のサービスを提供する「エムスリー」は海外の子会社が運用するシステムに不正アクセスを受け、個人情報を含むデータの一部が漏えいしたと発表しました。 漏えいした情報には口座の情報や健康に関する機微…",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-2ba818f9a7",
+   "source": "hatena",
+   "title": "ファミマ、コピー機サービスで36万件の情報漏洩か　印刷情報が流出 - 日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOUC18C6S0Y6A211C2000000/",
+   "score": 21,
+   "description": "ファミリーマートは18日、店舗に設置するマルチコピー機の印刷サービスのアプリで第三者による不正アクセスを確認し、印刷情報の一部が外部に漏洩した可能性があると発表した。約36万件の印刷情報が漏洩した恐れがあるとしている。スマホアプリを利用してアップロードした印刷情報を店舗のマルチコピー機で印刷する「ファミマネットワークプリント」で不正アクセスが確認された。アプリにアップロードされた印刷情報の一部",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-ba83974e1d",
+   "source": "hatena",
+   "title": "年末年始は「サービスを止める」　相次ぐサイバー攻撃受け「計画停止」広がる",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
+   "score": 132,
+   "description": "2026年後半は、サイバー攻撃による情報漏えいが激増している他、AIなどによってプログラムの脆弱性が次々に発見され、セキュリティ対策が企業の大きな課題になっている。 こうした状況を受け、年末年始の休暇中にWebサービスを予防的に止める「計画停止」を発表する企業や団体が相次いでいる。 IT求人から通販、JICA運営のサイトなど 計画停止を予定している顔ぶれは、求人サービスからECサイト、公的機関まで幅広い。 ITエンジニア向け転職サービス「Forkwell」を運営するフォークウェルは12月17日、29日午後10時ごろから1月3日午前9時ごろまでサービスを停止すると発表した。ログインや求人の閲覧・",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-eb2711730b",
+   "source": "hatena",
+   "title": "メルカリやメルペイなどの顧客情報流出か　7216人分の氏名や住所など　APIの設定ミスで",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
+   "score": 18,
+   "description": "メルカリは12月18日、同社およびグループ会社のメルペイ、メルコインが提供するサービスの利用状況を管理する社内システムから、情報が外部に流出した可能性があると発表した。APIの設定不備により、一部の記録が外部からアクセスできる状態になっていたという。対象には、顧客7216人分の氏名や住所、電話番号などが含まれる。 流出した可能性があるのは、退会者を含む顧客の識別番号やサービス利用状況の管理記録、管理メモなど。管理メモの一部には、担当者が問い合わせ対応などの際に記入した氏名、住所、生年月日、性別、電話番号、メールアドレス、問い合わせや取引の内容など、計7216人分の情報が含まれていた。マイナンバ",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-8c72a7864a",
+   "source": "hatena",
+   "title": "1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を - 週刊アスキー",
+   "url": "https://weekly.ascii.jp/elem/000/004/462/4462158/",
+   "score": 20,
+   "description": "パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力する機能。1Passwordのロックを解除した状態で悪意のあるWebサイトを開くと、保存している氏名やメールアドレス、クレジットカード番号の最初と最後の4桁を読み取られる恐れがあった。ユーザーが自動入力機能を使わなくても、Webサイトを開くだけで情報を取得される可能性が",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-96f356f0c3",
+   "source": "hatena",
+   "title": "約2200台のMacの認証先を「内製IdP」へ　DeNAが挑んだ認証基盤刷新の舞台裏",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news103.html",
+   "score": 31,
+   "description": "長年利用してきたOktaから自社開発のIdP（Identity Provider）へと認証基盤を移行したDeNA。その際、端末管理チームに課されたのは、約2200台のMacの認証先を切り替えながら、従来のPCデリバリーの流れを維持すること。Jamf Connectを活用した移行の舞台裏には、設定の細部を詰める試行錯誤と、大規模展開ならではの思わぬトラブルがあった。 2026年10月30日に開催された「Jamf Nation Live Tokyo 2026」で、DeNA IT本部IT統括部IT戦略部の秋葉慶吾氏が登壇。「内製IdPでも、いつものPCデリバリーを ～約2,200台のMacで実践した",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-9e7da8c698",
+   "source": "hatena",
+   "title": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について",
+   "url": "https://about.mercari.com/press/news/articles/20261218_incidentreport/",
+   "score": 9,
+   "description": "株式会社メルカリは、お客さまの当社グループ（株式会社メルカリ、株式会社メルペイ、株式会社メルコイン）サービスのご利用状態を確認・管理する社内システム（以下、本システム）について、記録を参照するための接続口の一部（以下、本API）が、外部からアクセスできる状態になっていたことにより、本システムに記録されている情報の一部が、外部に流出した可能性があることを確認いたしましたので、お知らせいたします。 本システムは、お客さまの氏名などの登録情報を管理するシステムではありません。また、本件に起因する、お客さまのアカウントへの不正ログインや、サービスのご利用への影響は、現時点で確認されておりません。 対象",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-008360f7ab",
+   "source": "hatena",
+   "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+   "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+   "score": 152,
+   "description": "昨今の漏洩祭りを考えると、個人情報は持てばもつほど危ないものになってきています。 「そうは言っても住所情報は配送のために保存しなきゃいけないじゃん」、僕もそう思っていました。 しかし、うまく設計すれば 住所情報を保存してなくても配送できます。 クレカ情報は保存してないんだから住所もいけるのでは 「クレカ番号を保存せずにクレカ決済する」一見魔法のようですが、これはすでに当たり前に行われています。決済トークンを使う 方法です。 最初にクレカを登録してもらうとき、カード情報は決済代行事業者に送信され、代わりに決済トークンが発行されます。各サービスはこのトークンで決済しているのです。 クレカそれ自体の",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-09849965be",
+   "source": "hatena",
+   "title": "PHP脆弱性で即日終了したゲーム「ワールドクエスト」　運営者に聞いた当時の葛藤──決断までの20分",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004113/",
+   "score": 37,
+   "description": "10月21日、Webサイトで広く使われるプログラミング言語「PHP」に深刻な脆弱性が見つかり、国内の多くのWebサービスやゲームが相次いで緊急メンテナンスに入った。各社が修正版の適用を急ぐ中、2011年に始まった旅行ゲーム「ワールドクエスト」は、その日のうちにサービスの終了を決めた。 なぜ修正ではなく終了を選んだのか、理由をワールドクエストを運営するマナブ・イガラシ（東京都渋谷区）の五十嵐学社長に聞いた。",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-af60230340",
+   "source": "hatena",
+   "title": "「コナミスタイル」過去23年分の顧客情報224万件流出か",
+   "url": "https://japan.cnet.com/article/35256581/",
+   "score": 7,
+   "description": "コナミデジタルエンタテインメントは12月17日、通販サイト「コナミスタイル」が不正アクセスを受け、約23年分の顧客登録情報が最大約224万件流出した可能性があると発表した。コナミスポーツも同日、旧通販サイトの顧客情報約39万件の流出を確認したと発表した。 コナミデジタルエンタテインメントは16日に不正アクセスを受け、直ちに外部からのアクセスを遮断してコナミスタイルのサービスを停止した。同社は、コナミスポーツが2023年まで提供していた通販サイトの運営も受託していた。両社は影響範囲を調べている。 コナミスタイルで流出の恐れがあるのは、2003年7月24日から2026年12月16日までの登録情報と",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-c21243ceb3",
+   "source": "hatena",
+   "title": "通販「プレミアムバンダイ」、最大4万1807人の個人情報流出",
+   "url": "https://japan.cnet.com/article/35256565/",
+   "score": 17,
+   "description": "BANDAI SPIRITSは12月17日、通販サイト「プレミアムバンダイ」のイベント会場受け取り機能を利用した人のうち、最大4万1807人の個人情報が漏えいしたと発表した。対象は、2017年11月以降に開かれたイベントで、注文した商品を会場で受け取る機能を使った人だ。",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-4668402d8e",
+   "source": "hatena",
+   "title": "JR東日本「えきねっと」に不正アクセス　JRE IDログインを一時停止",
+   "url": "https://www.watch.impress.co.jp/docs/news/2166154.html",
+   "score": 5,
+   "description": "",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-317e7f41a1",
+   "source": "hatena",
+   "title": "SBI子会社のバンキングアプリに不正アクセス、氏名や口座番号が漏えい　13社に提供、脆弱性の修正が一部で未完了 | テクノエッジ TechnoEdge",
+   "url": "https://www.techno-edge.net/article/2026/12/18/6056.html",
+   "score": 8,
+   "description": "SBIネオバンキングシステムは12月17日、金融機関向けに提供しているバンキングアプリが第三者の不正アクセスを受け、利用者の個人情報を含むデータが漏えいしたと公表しました。現時点で確認している項目は、氏名、性別、生年月日、メールアドレス、口座番号、一部の振込先情報、取引先メモです。対象の人数は公表していません。 同社はこのアプリを13社の金融機関に提供しています。同社の説明では、10月に脆弱性の総点検を実施して複数の脆弱性を把握し、アプリケーション基盤の契約先であるソフトバンクと、その提供元であるインドのHCLに対応を依頼しました。自社でもプログラムを修正し、8社では適用を完了していました。攻",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-683e413c97",
+   "source": "hatena",
+   "title": "メルカリ、一部APIが意図せず外部からアクセスできる状態だった。ユーザー情報流出の可能性　",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2166126.html",
+   "score": 19,
+   "description": "",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-d7a1208e0f",
+   "source": "hatena",
+   "title": "AWS WAF now detects Agentic Offensive Framework infrastructure - AWS",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+   "score": 20,
+   "description": "Fast, low cost frontier open weight model for agentic work",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-59d9a1fe78",
+   "source": "hatena",
+   "title": "Node.js — Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+   "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+   "score": 28,
+   "description": "Commercial support for versions past the Maintenance LTS phase is available through our OpenJS Ecosystem Sustainability Program partners Summary Node.js 26.15.1 fixes a critical memory corruption vulnerability in JSON.parse() that affects every earlier release of the 26.x line. JSON.parse() is imple",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-20f65a50e2",
+   "source": "hatena",
+   "title": "Node.js 26系に「緊急」脆弱性、遠隔からコード実行の恐れ　今すぐ更新を",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004178/",
+   "score": 4,
+   "description": "JavaScript実行環境「Node.js」の開発プロジェクトは12月17日（協定世界時）、Node.js 26系に深刻度「緊急」の脆弱性（CVE-2026-143945）が見つかったと発表した。JSONを送れる遠隔の攻撃者が、認証なしでプロセスをクラッシュさせたり、サーバ上で任意のコードを実行したりできる恐れがある。 12日に公開したNode.js 26.15.1で修正済み。Node.js 26.15.1をセキュリティアップデートとして扱い、できるだけ早く更新するよう呼び掛けている。 影響を受けるのは、Node.js 26系（26.15.0まで）と、Node.js 27のアルファ版。Nod",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-12b829f865",
+   "source": "hatena",
+   "title": "Museの限界（主にセキュリティ） 12/17更新",
+   "url": "https://zenn.dev/altiveil/articles/bb2c8ab5a2922b",
+   "score": 68,
+   "description": "Meta のパーソナル AI エージェント 「Muse」（主に Windows ネイティブ版）のセキュリティ上の限界・想定される攻撃手口・運用時の注意点を 随時追加していく備忘録 です 長文の読み物ではなく、後から見返しやすいリスト形式でまとめています 最終更新 2026-12-17（初版: Windows 版公開に伴う 10 の脅威と防衛ルールを整理） 前提条件 Windows ネイティブ版（Microsoft Store での名称「Muse from Meta」）は 2026年12月15〜16日に公開されたばかり で、Windows 固有の MXC 実装に対する第三者のペネトレーションテス",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-9793c73c91",
+   "source": "hatena",
+   "title": "piyolog運営者が憂う　「サイバー攻撃のお知らせ」の大問題",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/18/2000004151/",
+   "score": 15,
+   "description": "piyolog運営者が憂う 「サイバー攻撃のお知らせ」の大問題 2026年に公表された不正アクセスによるインシデントは543例に上り、その64.8％で侵入原因などの詳細が共有されていない。セキュリティ専門家のpiyokango氏が、被害の波及に備えるために企業が取り組むべき対策を示した。 セキュリティインシデントや深刻な脆弱（ぜいじゃく）性が判明すると、まず経緯を知るため「piyolog」を確認するセキュリティエンジニアもいるだろう。 長年にわたりセキュリティ関連の事件を追いかけ、情報をまとめてはブログやPodcastで伝えてきたpiyokango（ぴよかんご）氏が、「つながる組織。そして揺ら",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-1d46e6945c",
+   "source": "hatena",
+   "title": "November 2026 Security Incident: Technical Analysis | 1Password",
+   "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+   "score": 15,
+   "description": "Executive summaryOn November 17, a threat actor began using a stolen GitHub token to access and download 1Password source code and data. On November 19, they used the same token to push malicious code that our release process deployed to a backend service. The threat actor used the compromised backe",
+   "hatena_categories": [
+    "セキュリティ技術"
+   ]
+  },
+  {
+   "id": "hatena-b16e927c07",
+   "source": "hatena",
+   "title": "「判断の軸」をチームで共有する——変化に強いデザイン組織をつくる4つの視点 / 開発者向けブログ・イベント | GMO Developers",
+   "url": "https://developers.gmo.jp/design/89327/",
+   "score": 6,
+   "description": "この記事は GMOインターネットグループ アドベントカレンダー2026 16日目の記事です。 複数名でミッションに向き合うデザインチームにおいて、私自身が普段から意識していることを紹介します。キーワードは「体制や形が変化しても、判断が続くチーム」です。 事業やプロダクトの成長に伴い、チームの人数が増えたり、役割分担が変わったり、新しいメンバーが加わったりと、組織の形は常に変化し続けます。こうした変化の中でデザインの質や一貫性を保つために意識してきたことを、4つの視点にまとめました。 共有すべきは「判断の前提」 こんにちは。GMOペパボの山林です。 私はこれまで、ECサイト構築サービス「 カラー",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-d2cf06c557",
+   "source": "hatena",
+   "title": "JSConf JP 2026 にスポンサーとして参加しました！ - ドワンゴ教育サービス開発者ブログ",
+   "url": "https://blog.nnn.dev/entry/jsconf-jp-2026",
+   "score": 15,
+   "description": "こんにちは！ 教育事業の Web フロントでエンジニアをしています takosu です。 ドワンゴの教育事業では、学習サービス「ZEN Study」をはじめとする教育サービスを開発しています。 2026 年 11 月 22 日にベルサール神田で開催された JSConf JP 2026 に、ドワンゴはプレミアムスポンサーとして参加しました。 当日はブースを出展したほか、スポンサーセッションとスポンサー LT にメンバーが 1 人ずつ登壇しました。 本記事では、スポンサーをしている理由、ブースの 2 つの企画、登壇の内容の順にお伝えします。 なぜスポンサーをしているのか ドワンゴの教育事業は、昨年",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-8a943453f5",
+   "source": "hatena",
+   "title": "自由を愛するエンジニア達に銀行員は惚れ込んだ。OSSとビジネスを20年両立し続けられた理由【クリアコード】 - レバテックLAB",
+   "url": "https://levtech.jp/media/detail_995/",
+   "score": 36,
+   "description": "株式会社クリアコード 代表取締役 須藤 功平（すとう・こうへい） 2006年、株式会社クリアコードの設立に参画し、2008年より代表取締役。全文検索エンジン「Groonga」の主開発者であり、データ処理基盤「Apache Arrow」では過去にPMC chair（プロジェクト管理委員会議長）を務めるなど、国内外のフリーソフトウェア開発を牽引する。Rubyコミッターとしても知られる。『リーダブルコード』日本語版の解説も執筆。 X:@ktou GitHub:kou クリアコード公式サイト 取締役 足永 拓郎（あしえ・たくろう） 2006年の設立時より参画。Linux用日本語入力システム「SCIM-",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-cf864d0f53",
+   "source": "hatena",
+   "title": "Event Replay: OpenAIのForward Deployed Engineerが語る: 日本でのAI導入・展開の最前線 - Video | OpenAI Forum",
+   "url": "https://forum.openai.com/public/videos/event-replay-openainoforward-deployed-engineergaru-denoaino-2026-12-10",
+   "score": 18,
+   "description": "OpenAIの日本チームのFDE（Forward Deployed Engineer）が、顧客とともに課題を定義し、AIアプリケーションを構築する仕事について話します。OpenAIの研究チームと取り組んだスライド生成エージェントなど、顧客プロジェクトでの経験を紹介し、この役割に必要なスキルや、AIプロジェクトを実証実験にとどめず本番導入に進める方法についての質問に答えます。",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-ca39eddd96",
+   "source": "hatena",
+   "title": "Software Factory のその先 - プロダクト開発を支える \"Open Kitchen\" へ",
+   "url": "https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen",
+   "score": 34,
+   "description": "Sponsored · SiteGround - Reliable hosting with speed, security, and support you can count on. →",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-b4821294fd",
+   "source": "hatena",
+   "title": "AI時代のデータ基盤のつくり方 - 経営を動かすデータ基盤とAI時代のデータエンジニアの戦い方 -",
+   "url": "https://speakerdeck.com/gappy50/kurashiru-data-ontology",
+   "score": 27,
+   "description": "2026年12月15日 3社が語る、AI利活用を見据えたデータ基盤の整備と運用 主催 : レバテックLAB https://levtechlab.connpass.com/event/411574/",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-a8c48e5a34",
+   "source": "hatena",
+   "title": "【エキスパート座談会 #5】技術広報として、セキュリティにどう向き合い、どう発信するか / 開発者向けブログ・イベント | GMO Developers",
+   "url": "https://developers.gmo.jp/technology/89970/",
+   "score": 10,
+   "description": "こんにちは。GMOプライム・ストラテジーの相原です。 GMOインターネットグループのエキスパートは、特定の専門分野の第一人者としてグループに認定され、情報発信やイベントの開催などの技術広報活動に取り組んでいるメンバーです。エキスパートは隔週で「エキスパート定例」を開いていて、メンバーが持ち回りでテーマを出し、議論しています。今回は私がテーマを出し、「技術広報として、セキュリティにどう向き合い、どう発信するか」を話し合いました。 きっかけは、担当している製品のPHP脆弱性対応です。アップデートの提供に伴い、何をいつ、どこまで伝えるかでかなり悩みました。そこから、セキュリティに関わる発信について、",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-5636746c22",
+   "source": "hatena",
+   "title": "デザインシステムをそのまま実装で使う、Panda CSSの生かし方 - ドワンゴ教育サービス開発者ブログ",
+   "url": "https://blog.nnn.dev/entry/2026/12/16/110000",
+   "score": 25,
+   "description": "本記事はドワンゴ Advent Calendar 2026の16日目の記事です。 はじめに こんにちは。ZEN CompassのWebフロントエンドを担当しているk8oです。ZEN Compassは、N高等学校・S高等学校・R高等学校やZEN大学などで、生徒を支える先生や職員が使うWebサービスです。ZEN Studyでの学習の進み具合を確かめるところから、生徒一人ひとりへのコーチングまでを助けます。 そんなZEN CompassのWebフロントエンドでは、CSS in JSライブラリのPanda CSSを使っています。11月に開催されたJSConf JP 2026では、このPanda CSS",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-621fccbf8b",
+   "source": "hatena",
+   "title": "L.トーバルズ氏が開発者にアドバイス--「少なくとも冬休みはLLMを無視しよう」",
+   "url": "https://japan.zdnet.com/article/35256352/",
+   "score": 17,
+   "description": "Linus Torvalds氏は米国時間12月13日、「Linuxカーネルメーリングリスト」（LKML）への投稿で、「ここに特に驚くべきことはない。当然ながら、『これほど大きなrc7になったのも全く驚きではない』という点も含めてだ」と述べた。 今回のリリース候補（rc）には、細かな修正が多数盛り込まれている。同氏は続けて、「至るところに細かなランダムな修正が散在しているが、その大半はさまざまなAIツールによって指摘された箇所に対するものだろう」と推測した。 同氏によると、変更点の大半はいつも通りドライバー関連であり、これにSMBやFUSEにおけるファイルシステムの作業が加わっている。また、コア",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-1f2f8d7233",
+   "source": "hatena",
+   "title": "エンジニアがマーケティング領域に深く入り込んで気づいた、本当の課題 - Speee DEVELOPER BLOG",
+   "url": "https://tech.speee.jp/entry/engineer-in-marketing-field",
+   "score": 82,
+   "description": "※この記事は、2026 Speee Advent Calendar17日目の記事です。 昨日の記事はこちら はじめに こんにちは、リフォーム・リペア事業本部でエンジニアをしている橋本です。リフォームを考えている人とリフォーム会社をつなぐ「ヌリカエ」というサービスを担当しています。この記事は、エンジニアを目指しつつ、事業側の仕事にも関わってみたい28卒の学生に向けて書きました。 まずは、今の私の働き方をざっくり紹介させてください。 私のいる事業本部では、エンジニアが事業の現場に入り込む働き方を取り入れていこう、という流れがあります。現場の業務を自分で理解するところから始めて、それをソフトウェアに",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-9aff342719",
+   "source": "hatena",
+   "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+   "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
+   "score": 49,
+   "description": "はじめに こんにちは。ソフトバンク株式会社でプロダクトマネージャー（PdM）をしている中村友哉です。 現在、主に以下の2つのプロダクトの開発に携わっています。 TASUKI Annotation RAGデータ作成ツール：企業が保有するデータを生成AIで活用しやすい形式に変換し、回答精度の評価・改善を支援するプロダクト 全社RAG基盤：ソフトバンクの社内ナレッジを生成AIから活用できるようにし、社員が業務に必要な情報を取得できるようにするデータ基盤 全社RAG基盤については、以前、＠IT（ITmedia）の記事「1万9000人が利用するソフトバンクの「全社RAG基盤」 構築の泥臭い舞台裏」にて構",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-d2f5e484df",
+   "source": "hatena",
+   "title": "株式会社スマートバンクを退職します | stenyan[.]dev",
+   "url": "https://stenyan.dev/ja/posts/2026/12/15/leave-smartbank",
+   "score": 17,
+   "description": "この度 2026/11/30 をもって株式会社スマートバンクを退職しました。なお、転職先についてはまた後日公開すると思います。 スマートバンクに入社したきっかけ 株式会社スマートバンクにエンジニアとして入社しました (stefafafan) - inSmartBank では以下のようなことを書きました。 入社の決め手は主に「事業内容の面白さ」と「カルチャーフィット」です。 実際フィンテックとして面白いドメインでしたし、金融系とは思えないオープンさやスタートアップらしさだったので面白かったです。 また、入社の軸にはしていませんでしたが、個人的にはスマートバンクのデザインも評価していました。登壇資",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-9d7f32c3a9",
+   "source": "hatena",
+   "title": "「人を採用してしまっていいのか」AI時代、経営者はエンジニアに何を求めるのか【DeNA南場智子】 - エンジニアtype | 転職type",
+   "url": "https://type.jp/et/feature/32305/",
+   "score": 17,
+   "description": "NEW! 2026.12.14 ITニュース DeNAスタートアップAI 雇う側も、迷っている。 「人を採用してしまっていいのかっていう怖さは、前よりも大きくなっていると思うんですよ」 2026年12月10日、ディー・エヌ・エー（以下、DeNA）が開催した「DeNA Delight Conference with Startups」。イベント終了後のメディア向け取材会で、代表の南場智子さんは、スタートアップの採用をめぐる変化についてこう語った。 AIの進化によって、人を増やさずとも事業を成長させられるようになってきた。その変化が最も顕著に表れているのが、エンジニアの採用だという。 ところが、A",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-656051a029",
+   "source": "hatena",
+   "title": "SHIFTが「年収600万円以下」の採用をやめたワケ　年収に「300万円上乗せ」して採用したい人材は",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/14/news015.html",
+   "score": 10,
+   "description": "ソフトウェアテストを祖業とするSHIFTは2026年1月から、年収600万円以下のエンジニアの中途採用を止めた。一方で、それより上の層は、むしろ「大量に」採る方針だ。なぜ600万円なのか。同社の説明をたどると、これはテストを設計する人の年収水準にあたる。 テストの実行や設計で人が担ってきた作業は、その多くをAIが代わりにこなせるようになった。つまり600万円は、AIに任せられる仕事と人が要る仕事の境目に付いた値段ということになる。 では、AIに任せられない仕事をするエンジニアの年収は、何で決まるのか。 関連記事：多重下請けはもう必要ない 人月商売をやめたSHIFT、AI駆動開発で「プログラマー",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-1d37702060",
+   "source": "hatena",
+   "title": "多重下請け構造は「10年持たない」　AIが破壊するSIerの序列とエンジニアの価値",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news007.html",
+   "score": 32,
+   "description": "多重下請け構造は「10年持たない」 AIが破壊するSIerの序列とエンジニアの価値：SIerと情シスに迫られる役割転換 AIは開発現場を変えるだけではなく、SIerの稼ぎ方も、エンジニアの価値も、IT業界の序列すら変える可能性がある。ITRの甲元宏明氏は多重下請け構造について「10年は持たない」と警告した。人月ビジネスにしがみつく企業はどうなるのか。2030年に向けた業界再編のシナリオを読み解く。",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-6d41440c71",
+   "source": "hatena",
+   "title": "ビジネス職の内定から未経験でエンジニアへ。「できない」側に飛び込んで見えた3つの境界線 - Speee DEVELOPER BLOG",
+   "url": "https://tech.speee.jp/entry/from-business-to-engineer",
+   "score": 34,
+   "description": "※この記事は、2026 Speee Advent Calendar14日目の記事です。 昨日の記事はこちら 初めまして、不動産DX事業部でエンジニアをしている、26新卒の今野です。 1. エンジニアに挑戦することになった経緯 Speeeではビジネス職として内定をいただいていました。大学院の研究で少しPythonを使った経験からエンジニアに興味はあったものの、専門だったわけではないので未経験では厳しい世界だと思っていたからです。内定後に「AI時代だからこそ、エンジニア・ビジネスをあえて分けないハイブリッドな人材を生み出せるのでは」という構想を聞きました。人事やVPoEの方に興味を持っているという",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-0ede57b751",
+   "source": "hatena",
+   "title": "AI で前提が変わったので、プロダクトエンジニア指針を作った - READYFOR Tech Blog",
+   "url": "https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
+   "score": 52,
+   "description": "本記事は READYFOR 株式会社の READYFOR Advent Calendar 2026 の 14 日目の記事です。 はじめに READYFOR 株式会社でプリンシパルエンジニア、テックリード、エンジニアリングマネージャーをしている @yuji_developer です。 今年の 7 月にプロダクト＆エンジニアリング部で「READYFOR プロダクトエンジニア指針（2026年7月版）」を策定しました。今回はなぜ作ったのか、何を書いたのかを紹介します。 特に目新しいことを書いているわけではないと思いますが、AI 時代のエンジニアの在り方について考えている方の参考になれば幸いです。 はじ",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-2f3716ad88",
+   "source": "hatena",
+   "title": "ChatGPTを超えたAIエージェント「Muse」の衝撃——日常革命と「信頼」をめぐる7つの洞察 | Facebook | Mac OTAKARA",
+   "url": "https://www.macotakara.jp/etc/Facebook/entry-52569.html",
+   "score": 23,
+   "description": "※本サイトは、アフィリエイト広告および広告による収益を得て運営しています。購入により売上の一部が本サイトに還元されることがあります。 著名サイエンスジャーナリストのCleo Abram氏によるMetaの最高AI責任者Alexandr Wang氏へのインタビュー「The Biggest Launch Since ChatGPT」が公開されています。 多くの人は、AIを「質問への回答」に使っていますが、これは単なる「Google検索の高度版」に過ぎません。しかし、これは全く別もので、これは「エージェント」です。あなたのために電話をかけたり、タスクをこなしたりすることができます。 これまで、AIエー",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-58bb727366",
+   "source": "hatena",
+   "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った - Qiita",
+   "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca",
+   "score": 350,
+   "description": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? はじめに ネットワークやサーバーの運用をしていると、「いま自分が見えているIPアドレスは？」「このドメインのDNS、伝播した？」「この機器、いつ保守切れだっけ？」みたいな、ちょっとした確認作業が毎日発生します。 既存のツールサイトには長年お世話になってきましたが、スマホで使いづらい、ページが重い、知りたい情報（EOLや脆弱性）が載っていない",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-d9302e0782",
+   "source": "hatena",
+   "title": "還暦が見えてきたエンジニアの現実",
+   "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
+   "score": 113,
+   "description": "MOSHでソフトウェアエンジニアをしている masuyama です。 この記事はMOSHアドベントカレンダー12日目の記事です。 本日はネタ枠なので、気楽に読んでください。 前置き 今年、なんとサグラダ・ファミリアの主塔の外観が出来上がり[1]、完成する可能性が見えてきました。生きている間には完成しないだろうと聞いていたのですが、いつかは出来上がるものなんですね。このままAIが順調に進化したら、家庭用の、四次元ポケットのないドラえもんくらいは見ることができるでしょうか？ 横浜駅の完成[2]よりも早く実現しそうです。 思えば私の30年超のエンジニア人生は重工系のメーカーから始まり、ゲームなどのエ",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "hatena-e58f9de307",
+   "source": "hatena",
+   "title": "AIに聞く前に自分で考えるべきこと — Speee内定者インターンで得た3つの学び - Speee DEVELOPER BLOG",
+   "url": "https://tech.speee.jp/entry/think-before-asking-ai",
+   "score": 30,
+   "description": "※この記事は、2026 Speee Advent Calendar 12日目の記事です。 昨日の記事はこちら はじめに 3つのつまずきとそこから得た学び 学び① 「何に引っかかるのか」を自分で確かめる 学び② 「何のためか」を考える 学び③ 「何で決めるか」を考える 最終的に届けたもの これから大切にしていきたいこと おわりに はじめに こんにちは！Speeeの27卒エンジニア内定者の服部です。 2026年9月から内定者インターンとして、不動産DX事業部の業務をAI前提で再設計するプロジェクトに参画しています。 既存の業務にAIを取り入れるだけではなく、AIが存在することを前提に、業務のあり方",
+   "hatena_categories": [
+    "エンジニア"
+   ]
+  },
+  {
+   "id": "zenn-008360f7ab",
+   "source": "zenn",
+   "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+   "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+   "score": 191,
+   "description": "",
+   "author": "pandanoir",
+   "published_at": "2026-12-17T21:46:58.131+09:00"
+  },
+  {
+   "id": "zenn-a9f0ca5fd1",
+   "source": "zenn",
+   "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+   "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+   "score": 53,
+   "description": "",
+   "author": "choimake",
+   "published_at": "2026-12-18T13:25:45.585+09:00"
+  },
+  {
+   "id": "zenn-e96ae3ca47",
+   "source": "zenn",
+   "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
+   "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
+   "score": 37,
+   "description": "",
+   "author": "noetra_engineer",
+   "published_at": "2026-12-18T10:55:42.358+09:00"
+  },
+  {
+   "id": "zenn-fa68e86cca",
+   "source": "zenn",
+   "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
+   "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+   "score": 30,
+   "description": "",
+   "author": "yu_yukk_y",
+   "published_at": "2026-12-18T10:46:27.743+09:00"
+  },
+  {
+   "id": "zenn-a0bbcf7c42",
+   "source": "zenn",
+   "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+   "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+   "score": 14,
+   "description": "",
+   "author": "yutake27",
+   "published_at": "2026-12-18T17:03:09.193+09:00"
+  },
+  {
+   "id": "zenn-277c3acc4d",
+   "source": "zenn",
+   "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+   "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+   "score": 29,
+   "description": "",
+   "author": "nanasess",
+   "published_at": "2026-12-17T23:04:30.552+09:00"
+  },
+  {
+   "id": "zenn-5e03ba7fbe",
+   "source": "zenn",
+   "title": "私の結婚披露宴と脅威分析とリスクマネジメント",
+   "url": "https://zenn.dev/usuginu/articles/65cf9d5d3133e3",
+   "score": 25,
+   "description": "",
+   "author": "usuginu",
+   "published_at": "2026-12-17T22:47:35.350+09:00"
+  },
+  {
+   "id": "zenn-1dcf1c3e3f",
+   "source": "zenn",
+   "title": "自作RDBで学ぶストレージ管理",
+   "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
+   "score": 35,
+   "description": "",
+   "author": "sumasate",
+   "published_at": "2026-12-17T14:18:08.902+09:00"
+  },
+  {
+   "id": "zenn-7427b9973c",
+   "source": "zenn",
+   "title": "E2EをAIに丸投げする前の整備",
+   "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+   "score": 73,
+   "description": "",
+   "author": "nymph",
+   "published_at": "2026-12-16T12:00:06.201+09:00"
+  },
+  {
+   "id": "zenn-0b40d9b627",
+   "source": "zenn",
+   "title": "ローカルLLMのコーディングエージェントを試してみた",
+   "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+   "score": 14,
+   "description": "",
+   "author": "mediba9216",
+   "published_at": "2026-12-18T00:00:05.708+09:00"
+  },
+  {
+   "id": "zenn-c2a00afcd6",
+   "source": "zenn",
+   "title": "GitHub の新機能 PR artifacts を色々試してみた",
+   "url": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
+   "score": 30,
+   "description": "",
+   "author": "aki1990",
+   "published_at": "2026-12-17T10:54:45.789+09:00"
+  },
+  {
+   "id": "zenn-fb354adc84",
+   "source": "zenn",
+   "title": "今年使ったGo周りの技術スタック",
+   "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
+   "score": 28,
+   "description": "",
+   "author": "aqyuki",
+   "published_at": "2026-12-17T10:01:59.515+09:00"
+  },
+  {
+   "id": "zenn-054e347a21",
+   "source": "zenn",
+   "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+   "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+   "score": 132,
+   "description": "",
+   "author": "yana_gi",
+   "published_at": "2026-12-14T00:00:06.061+09:00"
+  },
+  {
+   "id": "zenn-fed42ec739",
+   "source": "zenn",
+   "title": "ECS Fargate の踏み台に移行した話",
+   "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
+   "score": 13,
+   "description": "",
+   "author": "gardener0921",
+   "published_at": "2026-12-18T12:00:06.900+09:00"
+  },
+  {
+   "id": "zenn-cb3d3a1548",
+   "source": "zenn",
+   "title": "大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応",
+   "url": "https://zenn.dev/noetra_techblog/articles/8636c4606ff271",
+   "score": 16,
+   "description": "",
+   "author": "noetra_engineer",
+   "published_at": "2026-12-18T10:54:32.385+09:00"
+  },
+  {
+   "id": "zenn-6334abaf16",
+   "source": "zenn",
+   "title": "Cloudflare Workers の OIDC Bindings を試してみる",
+   "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+   "score": 13,
+   "description": "",
+   "author": "nekoya3",
+   "published_at": "2026-12-18T01:26:54.421+09:00"
+  },
+  {
+   "id": "zenn-1154fec7a1",
+   "source": "zenn",
+   "title": "入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか",
+   "url": "https://zenn.dev/hacobu/articles/a072cd829f43cd",
+   "score": 17,
+   "description": "",
+   "author": "kackey",
+   "published_at": "2026-12-18T10:00:07.526+09:00"
+  },
+  {
+   "id": "zenn-89c70ca202",
+   "source": "zenn",
+   "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+   "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+   "score": 113,
+   "description": "",
+   "author": "namiki64",
+   "published_at": "2026-12-14T09:30:05.683+09:00"
+  },
+  {
+   "id": "zenn-0ccb546ea6",
+   "source": "zenn",
+   "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
+   "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
+   "score": 26,
+   "description": "",
+   "author": "key60228",
+   "published_at": "2026-12-17T12:00:09.308+09:00"
+  },
+  {
+   "id": "zenn-bb2187f8e9",
+   "source": "zenn",
+   "title": "Rustでホットリロードを実現する仕組みを追う",
+   "url": "https://zenn.dev/uniquevision/articles/e1509097c79e8d",
+   "score": 9,
+   "description": "",
+   "author": "ardririy",
+   "published_at": "2026-12-18T18:40:47.602+09:00"
+  },
+  {
+   "id": "hn-f6da055b78",
+   "source": "hn",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://news.ycombinator.com/item?id=50958822",
+   "score": 123,
+   "description": "",
+   "article_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "comments": 14
+  },
+  {
+   "id": "hn-b7d08cefe9",
+   "source": "hn",
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "url": "https://news.ycombinator.com/item?id=50955002",
+   "score": 831,
+   "description": "",
+   "article_url": "https://project-elyx.github.io/ATor/",
+   "comments": 266
+  },
+  {
+   "id": "hn-e095abf2b6",
+   "source": "hn",
+   "title": "Muse Glimmer 1.5",
+   "url": "https://news.ycombinator.com/item?id=50957517",
+   "score": 250,
+   "description": "",
+   "article_url": "https://dev.meta.ai/models/muse-glimmer",
+   "comments": 88
+  },
+  {
+   "id": "hn-599d8f7b57",
+   "source": "hn",
+   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+   "url": "https://news.ycombinator.com/item?id=50957204",
+   "score": 149,
+   "description": "",
+   "article_url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "comments": 53
+  },
+  {
+   "id": "hn-07bbdabb31",
+   "source": "hn",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "url": "https://news.ycombinator.com/item?id=50956530",
+   "score": 181,
+   "description": "",
+   "article_url": "https://github.com/V3sr/chonk.cpp",
+   "comments": 68
+  },
+  {
+   "id": "hn-33820c3adc",
+   "source": "hn",
+   "title": "New versions of CockroachDB are going to be closed source",
+   "url": "https://news.ycombinator.com/item?id=50957123",
+   "score": 183,
+   "description": "",
+   "article_url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "comments": 119
+  },
+  {
+   "id": "hn-7c0bd8c689",
+   "source": "hn",
+   "title": "GTA VI Now Playable at 30 FPS on Linux",
+   "url": "https://news.ycombinator.com/item?id=50957790",
+   "score": 162,
+   "description": "",
+   "article_url": "https://portwatch-vi.xyz/",
+   "comments": 125
+  },
+  {
+   "id": "hn-ca1b7a1531",
+   "source": "hn",
+   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+   "url": "https://news.ycombinator.com/item?id=50954980",
+   "score": 187,
+   "description": "",
+   "article_url": "https://github.com/emberian/swarmholler",
+   "comments": 12
+  },
+  {
+   "id": "hn-a17febf221",
+   "source": "hn",
+   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+   "url": "https://news.ycombinator.com/item?id=50958793",
+   "score": 12,
+   "description": "",
+   "article_url": "https://arxiv.org/abs/2612.14168",
+   "comments": 2
+  },
+  {
+   "id": "hn-4d38e709ce",
+   "source": "hn",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "url": "https://news.ycombinator.com/item?id=50953208",
+   "score": 387,
+   "description": "",
+   "article_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "comments": 167
+  },
+  {
+   "id": "hn-d11f4cabaf",
+   "source": "hn",
+   "title": "Bongo Cat",
+   "url": "https://news.ycombinator.com/item?id=50956647",
+   "score": 104,
+   "description": "",
+   "article_url": "https://bongo.cat/",
+   "comments": 10
+  },
+  {
+   "id": "hn-167995ce72",
+   "source": "hn",
+   "title": "Gemini Helium",
+   "url": "https://news.ycombinator.com/item?id=50953587",
+   "score": 591,
+   "description": "",
+   "article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "comments": 476
+  },
+  {
+   "id": "hn-6247c86df1",
+   "source": "hn",
+   "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+   "url": "https://news.ycombinator.com/item?id=50958326",
+   "score": 17,
+   "description": "",
+   "article_url": "https://arxiv.org/abs/2612.28930",
+   "comments": 0
+  },
+  {
+   "id": "hn-430d0bdda8",
+   "source": "hn",
+   "title": "Immich v4.0",
+   "url": "https://news.ycombinator.com/item?id=50957839",
+   "score": 117,
+   "description": "",
+   "article_url": "https://immich.app/blog/v4.0.0-release",
+   "comments": 38
+  },
+  {
+   "id": "hn-51cb455dc9",
+   "source": "hn",
+   "title": "Anthropic's Rattle Language",
+   "url": "https://news.ycombinator.com/item?id=50953345",
+   "score": 555,
+   "description": "",
+   "article_url": "https://github.com/anthropics/rattle",
+   "comments": 349
+  },
+  {
+   "id": "hn-e0f6745c1f",
+   "source": "hn",
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "url": "https://news.ycombinator.com/item?id=50952346",
+   "score": 165,
+   "description": "",
+   "article_url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+   "comments": 37
+  },
+  {
+   "id": "hn-445bae7043",
+   "source": "hn",
+   "title": "The Future of Libjpeg-Turbo",
+   "url": "https://news.ycombinator.com/item?id=50951802",
+   "score": 242,
+   "description": "",
+   "article_url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+   "comments": 114
+  },
+  {
+   "id": "hn-b4fd0f1ade",
+   "source": "hn",
+   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+   "url": "https://news.ycombinator.com/item?id=50957129",
+   "score": 26,
+   "description": "",
+   "article_url": "https://subjective.work/blog/piskuit/en.html",
+   "comments": 1
+  },
+  {
+   "id": "hn-661f04ad67",
+   "source": "hn",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://news.ycombinator.com/item?id=50948647",
+   "score": 468,
+   "description": "",
+   "article_url": "https://hamel.dev/blog/posts/benchmarks/",
+   "comments": 171
+  },
+  {
+   "id": "hn-611d3ba802",
+   "source": "hn",
+   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "url": "https://news.ycombinator.com/item?id=50955223",
+   "score": 339,
+   "description": "",
+   "article_url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "comments": 67
+  },
+  {
+   "id": "hn-1ba4c709b1",
+   "source": "hn",
+   "title": "Solution for Noita's eye messages puzzle",
+   "url": "https://news.ycombinator.com/item?id=50919657",
+   "score": 14,
+   "description": "",
+   "article_url": "https://github.com/Amon0x/noita-eyes",
+   "comments": 4
+  },
+  {
+   "id": "hn-6d3673ef06",
+   "source": "hn",
+   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+   "url": "https://news.ycombinator.com/item?id=50953837",
+   "score": 82,
+   "description": "",
+   "article_url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+   "comments": 58
+  },
+  {
+   "id": "hn-118184a73f",
+   "source": "hn",
+   "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
+   "url": "https://news.ycombinator.com/item?id=50931992",
+   "score": 11,
+   "description": "",
+   "article_url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
+   "comments": 3
+  },
+  {
+   "id": "hn-e57a01ed60",
+   "source": "hn",
+   "title": "I Love APL and Tacit Programming [video]",
+   "url": "https://news.ycombinator.com/item?id=50903730",
+   "score": 36,
+   "description": "",
+   "article_url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
+   "comments": 7
+  },
+  {
+   "id": "hn-ad67aa4b82",
+   "source": "hn",
+   "title": "Ask HN: Intentional Typos on HN?",
+   "url": "https://news.ycombinator.com/item?id=50953555",
+   "score": 54,
+   "description": "",
+   "article_url": "",
+   "comments": 106
+  },
+  {
+   "id": "hn-182d683ae7",
+   "source": "hn",
+   "title": "Long Live Anna's Archive",
+   "url": "https://news.ycombinator.com/item?id=50951237",
+   "score": 1116,
+   "description": "",
+   "article_url": "https://murugappan.com/long-live-annas-archive/",
+   "comments": 303
+  },
+  {
+   "id": "hn-fddb1fea5d",
+   "source": "hn",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "score": 132,
+   "description": "",
+   "article_url": "",
+   "comments": 198
+  },
+  {
+   "id": "hn-6f878a2664",
+   "source": "hn",
+   "title": "Ask HN: Should HN have its own /meet page?",
+   "url": "https://news.ycombinator.com/item?id=50950472",
+   "score": 315,
+   "description": "",
+   "article_url": "",
+   "comments": 137
+  },
+  {
+   "id": "hn-2eb4d201b8",
+   "source": "hn",
+   "title": "M 7.1 – East of Hokkaido, Japan",
+   "url": "https://news.ycombinator.com/item?id=50955630",
+   "score": 148,
+   "description": "",
+   "article_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "comments": 31
+  },
+  {
+   "id": "hn-1bc726b7e1",
+   "source": "hn",
+   "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+   "url": "https://news.ycombinator.com/item?id=50942995",
+   "score": 82,
+   "description": "",
+   "article_url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+   "comments": 14
+  },
+  {
+   "id": "github-6ef6a81d18",
+   "source": "github",
+   "title": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "score": 1243,
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "language": "Shell",
+   "stars_total": 352047
+  },
+  {
+   "id": "github-9e63294192",
+   "source": "github",
+   "title": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "score": 677,
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "language": "TypeScript",
+   "stars_total": 4011
+  },
+  {
+   "id": "github-d319eba04d",
+   "source": "github",
+   "title": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "score": 1136,
+   "description": "OpenAI Plugins",
+   "language": "JavaScript",
+   "stars_total": 12002
+  },
+  {
+   "id": "github-69ad7d63a1",
+   "source": "github",
+   "title": "php/php-src",
+   "url": "https://github.com/php/php-src",
+   "score": 24,
+   "description": "The PHP Interpreter",
+   "language": "C",
+   "stars_total": 41982
+  },
+  {
+   "id": "github-4daf8da327",
+   "source": "github",
+   "title": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "score": 718,
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "language": "Python",
+   "stars_total": 6576
+  },
+  {
+   "id": "github-75e4c49657",
+   "source": "github",
+   "title": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "score": 719,
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "language": "Python",
+   "stars_total": 65839
+  },
+  {
+   "id": "github-2ee009de68",
+   "source": "github",
+   "title": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "score": 1184,
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "language": "HTML",
+   "stars_total": 73570
+  },
+  {
+   "id": "github-1e49a71d3f",
+   "source": "github",
+   "title": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "score": 712,
+   "description": "An agentic skills framework & software development methodology that works.",
+   "language": "Shell",
+   "stars_total": 340437
+  },
+  {
+   "id": "github-debf4d8ec4",
+   "source": "github",
+   "title": "unitycatalog/unitycatalog",
+   "url": "https://github.com/unitycatalog/unitycatalog",
+   "score": 68,
+   "description": "Open, Multi-modal Catalog for Data & AI",
+   "language": "Java",
+   "stars_total": 4013
+  },
+  {
+   "id": "github-ab58c1d0d8",
+   "source": "github",
+   "title": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "score": 24,
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "language": "Rust",
+   "stars_total": 10560
+  },
+  {
+   "id": "github-1ace8a1b18",
+   "source": "github",
+   "title": "aquasecurity/trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "score": 323,
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "language": "Go",
+   "stars_total": 41099
+  },
+  {
+   "id": "github-bdd4706615",
+   "source": "github",
+   "title": "vllm-project/vllm-ascend",
+   "url": "https://github.com/vllm-project/vllm-ascend",
+   "score": 22,
+   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+   "language": "Python",
+   "stars_total": 3508
+  },
+  {
+   "id": "github-147822e980",
+   "source": "github",
+   "title": "NVIDIA/physicsnemo",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "score": 38,
+   "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "language": "Python",
+   "stars_total": 3816
+  },
+  {
+   "id": "security_aikido-e5b6a6c22a",
+   "source": "security",
+   "blog": "aikido",
+   "title": "Security by deception is back. Was it ever gone?",
+   "url": "https://www.aikido.dev/blog/deception-technology-history-honeypots",
+   "score": null,
+   "description": "Cyber deception stalled because decoys were expensive and easy to spot. AI made deception technology cheap for defenders and a drain on attackers. Category: News",
+   "published_at": "2026-12-18T18:42:00+00:00"
+  }
+ ]
+}
