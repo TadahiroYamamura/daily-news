@@ -1,12 +1,10 @@
 name: fetch-trend
 
 on:
-  schedule:
-    # 毎朝 6:17 JST(デフォルトブランチでのみ動く)。7:00 のClaude定期実行がこの結果を読む。
-    # 毎時0分はGitHub側の混雑で遅れやすいため、半端な分にずらしている。
-    - cron: "17 21 * * *"
+  # 毎朝 6:30 JST にClaudeの定期実行(リポジトリ接続済み)が手動実行で起動する。
+  # GitHubの schedule は数時間遅れることが多かったため使わない。
   workflow_dispatch:
-  # 作業ブランチでコードを変えたときに、その場で取得まで試すため(デフォルトブランチでは schedule のみ)
+  # 作業ブランチでコードを変えたときに、その場でテストと取得まで試すため(結果はコミットしない)
   push:
     branches-ignore: [develop]
     paths:
@@ -35,6 +33,8 @@ jobs:
       - name: Fetch
         run: python3 trend/fetch.py --raw-dir data/raw
       - name: Commit
+        # 取得結果をコミットするのは手動実行(develop)のときだけ。作業ブランチやPRに取得結果を混ぜない
+        if: github.event_name == 'workflow_dispatch'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"

@@ -4,10 +4,10 @@
 
 | 時刻(JST) | 実行場所 | やること |
 |---|---|---|
-| 6:17 | GitHub Actions (`.github/workflows/fetch-trend.yml`) | `trend/fetch.py` で全ソースを取得し `data/raw/YYYY-MM-DD.json` をコミット |
+| 6:30 | Claudeの定期実行(このリポジトリを接続済み)が GitHub Actions (`.github/workflows/fetch-trend.yml`) を手動実行で起動 | `trend/fetch.py` で全ソースを取得し `data/raw/YYYY-MM-DD.json` をコミット |
 | 7:00 | Claudeの定期実行(指示文は `trend/ROUTINE.md`) | clone → `report.py todo` → AIが `PROFILE.md` を基準に `scores.json` を書く → `report.py render` → Dropbox `/daily-news/YYYYMMDD/` に6ファイル |
 
-Claudeのクラウド実行環境からは各サイトに直接接続できない(ネットワーク設定で拒否される)ため、取得だけをActionsに分けている。
+Claudeのクラウド実行環境からは各サイトに直接接続できない(ネットワーク設定で拒否される)ため、取得だけをActionsに分けている。GitHubの `schedule` は毎日数時間遅れたため使わず、起動はClaudeの定期実行が行う。7:00の定期実行はリポジトリへの書き込み権限がないため、起動は6:30の定期実行に分けている。
 
 ## ソース
 
